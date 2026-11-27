@@ -1,0 +1,20 @@
+{
+  "episodes": 90,
+  "replay_ok": true,
+  "canonical_selections_verified": 1512,
+  "role_views_verified": 1800,
+  "semantic_failures": {
+    "I1F": 0,
+    "I1M": 1,
+    "RR": 0,
+    "I0M": 0,
+    "I0F": 0,
+    "RM": 0
+  },
+  "mock": false,
+  "tokens_in": 4933407,
+  "tokens_out": 33522,
+  "model_calls": 1399,
+  "abandoned_transport_attempts": [],
+  "observed_total_tokens": 4966929
+}

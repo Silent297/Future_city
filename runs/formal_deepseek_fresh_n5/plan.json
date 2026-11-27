@@ -1,0 +1,330 @@
+{
+  "plan_version": 1,
+  "protocol_version": "v2",
+  "decision_failure": "empty",
+  "model": "deepseek-v4.1-flash-1017",
+  "thinking": "disabled",
+  "temperature": 0,
+  "max_tokens": 3000,
+  "concurrency": 2,
+  "order_seed": 20261127,
+  "repeats": 5,
+  "mock": false,
+  "jobs": [
+    {
+      "scenario": "S1",
+      "condition": "M2",
+      "seed": 5
+    },
+    {
+      "scenario": "S2",
+      "condition": "R",
+      "seed": 2
+    },
+    {
+      "scenario": "S2",
+      "condition": "M3",
+      "seed": 4
+    },
+    {
+      "scenario": "S1",
+      "condition": "S",
+      "seed": 2
+    },
+    {
+      "scenario": "S3",
+      "condition": "R",
+      "seed": 1
+    },
+    {
+      "scenario": "S2",
+      "condition": "M3",
+      "seed": 5
+    },
+    {
+      "scenario": "S1",
+      "condition": "R",
+      "seed": 1
+    },
+    {
+      "scenario": "S1",
+      "condition": "M2",
+      "seed": 2
+    },
+    {
+      "scenario": "S2",
+      "condition": "S",
+      "seed": 3
+    },
+    {
+      "scenario": "S2",
+      "condition": "M2",
+      "seed": 3
+    },
+    {
+      "scenario": "S3",
+      "condition": "M2",
+      "seed": 1
+    },
+    {
+      "scenario": "S2",
+      "condition": "S",
+      "seed": 2
+    },
+    {
+      "scenario": "S2",
+      "condition": "M3",
+      "seed": 1
+    },
+    {
+      "scenario": "S3",
+      "condition": "R",
+      "seed": 3
+    },
+    {
+      "scenario": "S2",
+      "condition": "R",
+      "seed": 5
+    },
+    {
+      "scenario": "S3",
+      "condition": "M3",
+      "seed": 1
+    },
+    {
+      "scenario": "S2",
+      "condition": "R",
+      "seed": 4
+    },
+    {
+      "scenario": "S3",
+      "condition": "R",
+      "seed": 2
+    },
+    {
+      "scenario": "S2",
+      "condition": "R",
+      "seed": 1
+    },
+    {
+      "scenario": "S1",
+      "condition": "R",
+      "seed": 5
+    },
+    {
+      "scenario": "S1",
+      "condition": "S",
+      "seed": 4
+    },
+    {
+      "scenario": "S1",
+      "condition": "M2",
+      "seed": 3
+    },
+    {
+      "scenario": "S3",
+      "condition": "S",
+      "seed": 2
+    },
+    {
+      "scenario": "S3",
+      "condition": "M2",
+      "seed": 5
+    },
+    {
+      "scenario": "S1",
+      "condition": "S",
+      "seed": 3
+    },
+    {
+      "scenario": "S3",
+      "condition": "S",
+      "seed": 5
+    },
+    {
+      "scenario": "S3",
+      "condition": "S",
+      "seed": 4
+    },
+    {
+      "scenario": "S3",
+      "condition": "R",
+      "seed": 5
+    },
+    {
+      "scenario": "S3",
+      "condition": "M3",
+      "seed": 3
+    },
+    {
+      "scenario": "S2",
+      "condition": "M3",
+      "seed": 2
+    },
+    {
+      "scenario": "S2",
+      "condition": "R",
+      "seed": 3
+    },
+    {
+      "scenario": "S2",
+      "condition": "M2",
+      "seed": 1
+    },
+    {
+      "scenario": "S3",
+      "condition": "S",
+      "seed": 3
+    },
+    {
+      "scenario": "S2",
+      "condition": "M2",
+      "seed": 4
+    },
+    {
+      "scenario": "S2",
+      "condition": "S",
+      "seed": 4
+    },
+    {
+      "scenario": "S1",
+      "condition": "R",
+      "seed": 4
+    },
+    {
+      "scenario": "S1",
+      "condition": "R",
+      "seed": 2
+    },
+    {
+      "scenario": "S3",
+      "condition": "M3",
+      "seed": 2
+    },
+    {
+      "scenario": "S2",
+      "condition": "M2",
+      "seed": 2
+    },
+    {
+      "scenario": "S3",
+      "condition": "M3",
+      "seed": 4
+    },
+    {
+      "scenario": "S3",
+      "condition": "R",
+      "seed": 4
+    },
+    {
+      "scenario": "S1",
+      "condition": "M2",
+      "seed": 4
+    },
+    {
+      "scenario": "S3",
+      "condition": "S",
+      "seed": 1
+    },
+    {
+      "scenario": "S3",
+      "condition": "M3",
+      "seed": 5
+    },
+    {
+      "scenario": "S2",
+      "condition": "S",
+      "seed": 5
+    },
+    {
+      "scenario": "S3",
+      "condition": "M2",
+      "seed": 2
+    },
+    {
+      "scenario": "S1",
+      "condition": "S",
+      "seed": 1
+    },
+    {
+      "scenario": "S1",
+      "condition": "M3",
+      "seed": 3
+    },
+    {
+      "scenario": "S1",
+      "condition": "M3",
+      "seed": 1
+    },
+    {
+      "scenario": "S2",
+      "condition": "S",
+      "seed": 1
+    },
+    {
+      "scenario": "S1",
+      "condition": "M3",
+      "seed": 4
+    },
+    {
+      "scenario": "S1",
+      "condition": "M2",
+      "seed": 1
+    },
+    {
+      "scenario": "S1",
+      "condition": "S",
+      "seed": 5
+    },
+    {
+      "scenario": "S3",
+      "condition": "M2",
+      "seed": 4
+    },
+    {
+      "scenario": "S2",
+      "condition": "M2",
+      "seed": 5
+    },
+    {
+      "scenario": "S1",
+      "condition": "M3",
+      "seed": 5
+    },
+    {
+      "scenario": "S3",
+      "condition": "M2",
+      "seed": 3
+    },
+    {
+      "scenario": "S1",
+      "condition": "M3",
+      "seed": 2
+    },
+    {
+      "scenario": "S2",
+      "condition": "M3",
+      "seed": 3
+    },
+    {
+      "scenario": "S1",
+      "condition": "R",
+      "seed": 3
+    }
+  ],
+  "source_sha256": {
+    "src\\c06\\__init__.py": "fbfa97b3f76b90ce0d185ea630e56e89af3a966bd619d8bb0a6c614d0f9159ae",
+    "src\\c06\\actions.py": "da1a96c6a4c9c0f0edd58560a0407838fc0e0ff0d6747f930624a31583ce1394",
+    "src\\c06\\agents.py": "9f4b2e19f8b4830bf90f00adf8cd3efaafab88ba6456ecfdb7b5ee4873486358",
+    "src\\c06\\analysis.py": "6d0c2ac94d0ac2ab72122eb300f160fc84c166a3c05eedfa0cc875d3efdf1ccf",
+    "src\\c06\\decision.py": "b5a68ff6898e1c539e778a96cf1a8040da4565f68d221b991a7c0b4336d54b33",
+    "src\\c06\\llm.py": "8ad1172f2b8b253db4c25629b422eb43e436901f3009a9e46658174bc754b35b",
+    "src\\c06\\protocol.py": "23d637815b9dde2de3e1b0e1fd1e4ebaf619bcd6e59e8ca5f8635f5f0cd9c17f",
+    "src\\c06\\revised.py": "626304ba81aff170cd7c470022a864668768ae50b149f483d76962b36c6a11af",
+    "src\\c06\\run.py": "d20ea2fab4d24d57412f0617011b6294fad64a3e7327db1648150e82eac176c9",
+    "src\\c06\\runner.py": "95e37f0a3707d4ea981540e3c71dfc8fe2988073f6941e29e5aa1b3c210e2a6b",
+    "src\\c06\\scenarios.py": "4abad26f4c139f71a83998ec7ea644c9f2ce3bc1a16a2d5ba18b73d965835c1c",
+    "src\\c06\\simulator.py": "ea5de314f57917b29f20c57979eaf24b671abec844d55b6c3e6f3697e6e8cc68",
+    "src\\c06\\types.py": "22233e6d24094053bff2961606de373a4a95235e7ece7d172bd554ebd96f2288"
+  }
+}

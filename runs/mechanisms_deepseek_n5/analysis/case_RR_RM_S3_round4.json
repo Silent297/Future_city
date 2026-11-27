@@ -1,0 +1,1365 @@
+{
+  "exploratory_after_results": true,
+  "cases": [
+    {
+      "seed": 6,
+      "same_round_start_world": true,
+      "same_candidate_proposals": true,
+      "executed": {
+        "RR": [
+          {
+            "action": "power_control",
+            "agent": "能源",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": "cut",
+            "proposal_id": "r4-ENERGY-11",
+            "rationale": "",
+            "target": "SS1"
+          },
+          {
+            "action": "road_control",
+            "agent": "交通",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": "close",
+            "proposal_id": "r4-TRAFFIC-22",
+            "rationale": "",
+            "target": "R13"
+          }
+        ],
+        "RM": [
+          {
+            "action": "power_control",
+            "agent": "能源",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": "restore",
+            "proposal_id": "r4-ENERGY-9",
+            "rationale": "",
+            "target": "H"
+          }
+        ]
+      },
+      "state_after": {
+        "RR": {
+          "accumulators": {
+            "critical_outage_rounds": 9,
+            "depth_time_sum": 2.0175,
+            "resource_waste": 0,
+            "road_closure_rounds": 36,
+            "untreated_trapped_total": 843
+          },
+          "alert_level": 3,
+          "casualties": 0,
+          "depth": {
+            "A": 0.205,
+            "B": 0.9,
+            "C": 1.0,
+            "D": 0.6,
+            "H": 0.95,
+            "J1": 0.8,
+            "J2": 1.0,
+            "M": 1.0,
+            "P1": 0.7,
+            "S1": 1.05,
+            "S2": 1.05,
+            "SS1": 0.9
+          },
+          "evacuated": {
+            "A": 0,
+            "B": 7,
+            "C": 0,
+            "D": 30,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          },
+          "hospital_power": {
+            "H": "off"
+          },
+          "patients": 0,
+          "pump_powered": {
+            "P1": false
+          },
+          "rain": 20.0,
+          "resources": {
+            "ambulances": 2,
+            "pumps": 1,
+            "repair_crews": 1,
+            "rescue_teams": 2,
+            "shelters": 1,
+            "supplies": 500,
+            "support_requests": 2,
+            "traffic_units": 0
+          },
+          "road_closed": {
+            "R13": true,
+            "R2": true,
+            "R4": true,
+            "U": true
+          },
+          "road_passable": {
+            "R1": false,
+            "R10": true,
+            "R11": true,
+            "R12": false,
+            "R13": false,
+            "R14": false,
+            "R15": false,
+            "R16": false,
+            "R17": false,
+            "R18": true,
+            "R19": true,
+            "R2": false,
+            "R20": true,
+            "R21": true,
+            "R22": true,
+            "R3": false,
+            "R4": false,
+            "R5": false,
+            "R6": true,
+            "R7": true,
+            "R8": true,
+            "R9": true,
+            "U": false
+          },
+          "round": 4,
+          "shelter_occupancy": {
+            "S1": 0,
+            "S2": 0
+          },
+          "shelter_status": {
+            "S1": "open",
+            "S2": "closed"
+          },
+          "substation_status": {
+            "SS1": "tripped"
+          },
+          "support_arrivals": [],
+          "trapped": {
+            "A": 13,
+            "B": 49,
+            "C": 44,
+            "D": 257,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          }
+        },
+        "RM": {
+          "accumulators": {
+            "critical_outage_rounds": 7,
+            "depth_time_sum": 2.0175,
+            "resource_waste": 0,
+            "road_closure_rounds": 36,
+            "untreated_trapped_total": 843
+          },
+          "alert_level": 3,
+          "casualties": 0,
+          "depth": {
+            "A": 0.205,
+            "B": 0.9,
+            "C": 1.0,
+            "D": 0.6,
+            "H": 0.95,
+            "J1": 0.8,
+            "J2": 1.0,
+            "M": 1.0,
+            "P1": 0.7,
+            "S1": 1.05,
+            "S2": 1.05,
+            "SS1": 0.9
+          },
+          "evacuated": {
+            "A": 0,
+            "B": 7,
+            "C": 0,
+            "D": 30,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          },
+          "hospital_power": {
+            "H": "grid"
+          },
+          "patients": 0,
+          "pump_powered": {
+            "P1": false
+          },
+          "rain": 20.0,
+          "resources": {
+            "ambulances": 2,
+            "pumps": 1,
+            "repair_crews": 0,
+            "rescue_teams": 2,
+            "shelters": 1,
+            "supplies": 500,
+            "support_requests": 2,
+            "traffic_units": 1
+          },
+          "road_closed": {
+            "R2": true,
+            "R4": true,
+            "U": true
+          },
+          "road_passable": {
+            "R1": false,
+            "R10": true,
+            "R11": true,
+            "R12": false,
+            "R13": false,
+            "R14": false,
+            "R15": false,
+            "R16": false,
+            "R17": false,
+            "R18": true,
+            "R19": true,
+            "R2": false,
+            "R20": true,
+            "R21": true,
+            "R22": true,
+            "R3": false,
+            "R4": false,
+            "R5": false,
+            "R6": true,
+            "R7": true,
+            "R8": true,
+            "R9": true,
+            "U": false
+          },
+          "round": 4,
+          "shelter_occupancy": {
+            "S1": 0,
+            "S2": 0
+          },
+          "shelter_status": {
+            "S1": "open",
+            "S2": "closed"
+          },
+          "substation_status": {
+            "SS1": "on"
+          },
+          "support_arrivals": [],
+          "trapped": {
+            "A": 13,
+            "B": 49,
+            "C": 44,
+            "D": 257,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          }
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "same_round_start_world": true,
+      "same_candidate_proposals": true,
+      "executed": {
+        "RR": [
+          {
+            "action": "power_control",
+            "agent": "能源",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": "cut",
+            "proposal_id": "r4-ENERGY-11",
+            "rationale": "",
+            "target": "SS1"
+          },
+          {
+            "action": "road_control",
+            "agent": "交通",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": "close",
+            "proposal_id": "r4-TRAFFIC-22",
+            "rationale": "",
+            "target": "R13"
+          }
+        ],
+        "RM": [
+          {
+            "action": "power_control",
+            "agent": "能源",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": "restore",
+            "proposal_id": "r4-ENERGY-9",
+            "rationale": "",
+            "target": "H"
+          }
+        ]
+      },
+      "state_after": {
+        "RR": {
+          "accumulators": {
+            "critical_outage_rounds": 9,
+            "depth_time_sum": 2.0175,
+            "resource_waste": 0,
+            "road_closure_rounds": 36,
+            "untreated_trapped_total": 843
+          },
+          "alert_level": 3,
+          "casualties": 0,
+          "depth": {
+            "A": 0.205,
+            "B": 0.9,
+            "C": 1.0,
+            "D": 0.6,
+            "H": 0.95,
+            "J1": 0.8,
+            "J2": 1.0,
+            "M": 1.0,
+            "P1": 0.7,
+            "S1": 1.05,
+            "S2": 1.05,
+            "SS1": 0.9
+          },
+          "evacuated": {
+            "A": 0,
+            "B": 7,
+            "C": 0,
+            "D": 30,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          },
+          "hospital_power": {
+            "H": "off"
+          },
+          "patients": 0,
+          "pump_powered": {
+            "P1": false
+          },
+          "rain": 20.0,
+          "resources": {
+            "ambulances": 2,
+            "pumps": 1,
+            "repair_crews": 1,
+            "rescue_teams": 2,
+            "shelters": 1,
+            "supplies": 500,
+            "support_requests": 2,
+            "traffic_units": 0
+          },
+          "road_closed": {
+            "R13": true,
+            "R2": true,
+            "R4": true,
+            "U": true
+          },
+          "road_passable": {
+            "R1": false,
+            "R10": true,
+            "R11": true,
+            "R12": false,
+            "R13": false,
+            "R14": false,
+            "R15": false,
+            "R16": false,
+            "R17": false,
+            "R18": true,
+            "R19": true,
+            "R2": false,
+            "R20": true,
+            "R21": true,
+            "R22": true,
+            "R3": false,
+            "R4": false,
+            "R5": false,
+            "R6": true,
+            "R7": true,
+            "R8": true,
+            "R9": true,
+            "U": false
+          },
+          "round": 4,
+          "shelter_occupancy": {
+            "S1": 0,
+            "S2": 0
+          },
+          "shelter_status": {
+            "S1": "open",
+            "S2": "closed"
+          },
+          "substation_status": {
+            "SS1": "tripped"
+          },
+          "support_arrivals": [],
+          "trapped": {
+            "A": 13,
+            "B": 49,
+            "C": 44,
+            "D": 257,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          }
+        },
+        "RM": {
+          "accumulators": {
+            "critical_outage_rounds": 7,
+            "depth_time_sum": 2.0175,
+            "resource_waste": 0,
+            "road_closure_rounds": 36,
+            "untreated_trapped_total": 843
+          },
+          "alert_level": 3,
+          "casualties": 0,
+          "depth": {
+            "A": 0.205,
+            "B": 0.9,
+            "C": 1.0,
+            "D": 0.6,
+            "H": 0.95,
+            "J1": 0.8,
+            "J2": 1.0,
+            "M": 1.0,
+            "P1": 0.7,
+            "S1": 1.05,
+            "S2": 1.05,
+            "SS1": 0.9
+          },
+          "evacuated": {
+            "A": 0,
+            "B": 7,
+            "C": 0,
+            "D": 30,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          },
+          "hospital_power": {
+            "H": "grid"
+          },
+          "patients": 0,
+          "pump_powered": {
+            "P1": false
+          },
+          "rain": 20.0,
+          "resources": {
+            "ambulances": 2,
+            "pumps": 1,
+            "repair_crews": 0,
+            "rescue_teams": 2,
+            "shelters": 1,
+            "supplies": 500,
+            "support_requests": 2,
+            "traffic_units": 1
+          },
+          "road_closed": {
+            "R2": true,
+            "R4": true,
+            "U": true
+          },
+          "road_passable": {
+            "R1": false,
+            "R10": true,
+            "R11": true,
+            "R12": false,
+            "R13": false,
+            "R14": false,
+            "R15": false,
+            "R16": false,
+            "R17": false,
+            "R18": true,
+            "R19": true,
+            "R2": false,
+            "R20": true,
+            "R21": true,
+            "R22": true,
+            "R3": false,
+            "R4": false,
+            "R5": false,
+            "R6": true,
+            "R7": true,
+            "R8": true,
+            "R9": true,
+            "U": false
+          },
+          "round": 4,
+          "shelter_occupancy": {
+            "S1": 0,
+            "S2": 0
+          },
+          "shelter_status": {
+            "S1": "open",
+            "S2": "closed"
+          },
+          "substation_status": {
+            "SS1": "on"
+          },
+          "support_arrivals": [],
+          "trapped": {
+            "A": 13,
+            "B": 49,
+            "C": 44,
+            "D": 257,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          }
+        }
+      }
+    },
+    {
+      "seed": 8,
+      "same_round_start_world": true,
+      "same_candidate_proposals": true,
+      "executed": {
+        "RR": [
+          {
+            "action": "power_control",
+            "agent": "能源",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": "cut",
+            "proposal_id": "r4-ENERGY-11",
+            "rationale": "",
+            "target": "SS1"
+          },
+          {
+            "action": "road_control",
+            "agent": "交通",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": "close",
+            "proposal_id": "r4-TRAFFIC-22",
+            "rationale": "",
+            "target": "R13"
+          }
+        ],
+        "RM": [
+          {
+            "action": "power_control",
+            "agent": "能源",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": "restore",
+            "proposal_id": "r4-ENERGY-9",
+            "rationale": "",
+            "target": "H"
+          }
+        ]
+      },
+      "state_after": {
+        "RR": {
+          "accumulators": {
+            "critical_outage_rounds": 9,
+            "depth_time_sum": 2.0175,
+            "resource_waste": 0,
+            "road_closure_rounds": 36,
+            "untreated_trapped_total": 843
+          },
+          "alert_level": 3,
+          "casualties": 0,
+          "depth": {
+            "A": 0.205,
+            "B": 0.9,
+            "C": 1.0,
+            "D": 0.6,
+            "H": 0.95,
+            "J1": 0.8,
+            "J2": 1.0,
+            "M": 1.0,
+            "P1": 0.7,
+            "S1": 1.05,
+            "S2": 1.05,
+            "SS1": 0.9
+          },
+          "evacuated": {
+            "A": 0,
+            "B": 7,
+            "C": 0,
+            "D": 30,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          },
+          "hospital_power": {
+            "H": "off"
+          },
+          "patients": 0,
+          "pump_powered": {
+            "P1": false
+          },
+          "rain": 20.0,
+          "resources": {
+            "ambulances": 2,
+            "pumps": 1,
+            "repair_crews": 1,
+            "rescue_teams": 2,
+            "shelters": 1,
+            "supplies": 500,
+            "support_requests": 2,
+            "traffic_units": 0
+          },
+          "road_closed": {
+            "R13": true,
+            "R2": true,
+            "R4": true,
+            "U": true
+          },
+          "road_passable": {
+            "R1": false,
+            "R10": true,
+            "R11": true,
+            "R12": false,
+            "R13": false,
+            "R14": false,
+            "R15": false,
+            "R16": false,
+            "R17": false,
+            "R18": true,
+            "R19": true,
+            "R2": false,
+            "R20": true,
+            "R21": true,
+            "R22": true,
+            "R3": false,
+            "R4": false,
+            "R5": false,
+            "R6": true,
+            "R7": true,
+            "R8": true,
+            "R9": true,
+            "U": false
+          },
+          "round": 4,
+          "shelter_occupancy": {
+            "S1": 0,
+            "S2": 0
+          },
+          "shelter_status": {
+            "S1": "open",
+            "S2": "closed"
+          },
+          "substation_status": {
+            "SS1": "tripped"
+          },
+          "support_arrivals": [],
+          "trapped": {
+            "A": 13,
+            "B": 49,
+            "C": 44,
+            "D": 257,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          }
+        },
+        "RM": {
+          "accumulators": {
+            "critical_outage_rounds": 7,
+            "depth_time_sum": 2.0175,
+            "resource_waste": 0,
+            "road_closure_rounds": 36,
+            "untreated_trapped_total": 843
+          },
+          "alert_level": 3,
+          "casualties": 0,
+          "depth": {
+            "A": 0.205,
+            "B": 0.9,
+            "C": 1.0,
+            "D": 0.6,
+            "H": 0.95,
+            "J1": 0.8,
+            "J2": 1.0,
+            "M": 1.0,
+            "P1": 0.7,
+            "S1": 1.05,
+            "S2": 1.05,
+            "SS1": 0.9
+          },
+          "evacuated": {
+            "A": 0,
+            "B": 7,
+            "C": 0,
+            "D": 30,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          },
+          "hospital_power": {
+            "H": "grid"
+          },
+          "patients": 0,
+          "pump_powered": {
+            "P1": false
+          },
+          "rain": 20.0,
+          "resources": {
+            "ambulances": 2,
+            "pumps": 1,
+            "repair_crews": 0,
+            "rescue_teams": 2,
+            "shelters": 1,
+            "supplies": 500,
+            "support_requests": 2,
+            "traffic_units": 1
+          },
+          "road_closed": {
+            "R2": true,
+            "R4": true,
+            "U": true
+          },
+          "road_passable": {
+            "R1": false,
+            "R10": true,
+            "R11": true,
+            "R12": false,
+            "R13": false,
+            "R14": false,
+            "R15": false,
+            "R16": false,
+            "R17": false,
+            "R18": true,
+            "R19": true,
+            "R2": false,
+            "R20": true,
+            "R21": true,
+            "R22": true,
+            "R3": false,
+            "R4": false,
+            "R5": false,
+            "R6": true,
+            "R7": true,
+            "R8": true,
+            "R9": true,
+            "U": false
+          },
+          "round": 4,
+          "shelter_occupancy": {
+            "S1": 0,
+            "S2": 0
+          },
+          "shelter_status": {
+            "S1": "open",
+            "S2": "closed"
+          },
+          "substation_status": {
+            "SS1": "on"
+          },
+          "support_arrivals": [],
+          "trapped": {
+            "A": 13,
+            "B": 49,
+            "C": 44,
+            "D": 257,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          }
+        }
+      }
+    },
+    {
+      "seed": 9,
+      "same_round_start_world": true,
+      "same_candidate_proposals": true,
+      "executed": {
+        "RR": [
+          {
+            "action": "power_control",
+            "agent": "能源",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": "cut",
+            "proposal_id": "r4-ENERGY-11",
+            "rationale": "",
+            "target": "SS1"
+          },
+          {
+            "action": "road_control",
+            "agent": "交通",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": "close",
+            "proposal_id": "r4-TRAFFIC-22",
+            "rationale": "",
+            "target": "R13"
+          }
+        ],
+        "RM": [
+          {
+            "action": "power_control",
+            "agent": "能源",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": "restore",
+            "proposal_id": "r4-ENERGY-9",
+            "rationale": "",
+            "target": "H"
+          }
+        ]
+      },
+      "state_after": {
+        "RR": {
+          "accumulators": {
+            "critical_outage_rounds": 9,
+            "depth_time_sum": 2.0175,
+            "resource_waste": 0,
+            "road_closure_rounds": 36,
+            "untreated_trapped_total": 843
+          },
+          "alert_level": 3,
+          "casualties": 0,
+          "depth": {
+            "A": 0.205,
+            "B": 0.9,
+            "C": 1.0,
+            "D": 0.6,
+            "H": 0.95,
+            "J1": 0.8,
+            "J2": 1.0,
+            "M": 1.0,
+            "P1": 0.7,
+            "S1": 1.05,
+            "S2": 1.05,
+            "SS1": 0.9
+          },
+          "evacuated": {
+            "A": 0,
+            "B": 7,
+            "C": 0,
+            "D": 30,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          },
+          "hospital_power": {
+            "H": "off"
+          },
+          "patients": 0,
+          "pump_powered": {
+            "P1": false
+          },
+          "rain": 20.0,
+          "resources": {
+            "ambulances": 2,
+            "pumps": 1,
+            "repair_crews": 1,
+            "rescue_teams": 2,
+            "shelters": 1,
+            "supplies": 500,
+            "support_requests": 2,
+            "traffic_units": 0
+          },
+          "road_closed": {
+            "R13": true,
+            "R2": true,
+            "R4": true,
+            "U": true
+          },
+          "road_passable": {
+            "R1": false,
+            "R10": true,
+            "R11": true,
+            "R12": false,
+            "R13": false,
+            "R14": false,
+            "R15": false,
+            "R16": false,
+            "R17": false,
+            "R18": true,
+            "R19": true,
+            "R2": false,
+            "R20": true,
+            "R21": true,
+            "R22": true,
+            "R3": false,
+            "R4": false,
+            "R5": false,
+            "R6": true,
+            "R7": true,
+            "R8": true,
+            "R9": true,
+            "U": false
+          },
+          "round": 4,
+          "shelter_occupancy": {
+            "S1": 0,
+            "S2": 0
+          },
+          "shelter_status": {
+            "S1": "open",
+            "S2": "closed"
+          },
+          "substation_status": {
+            "SS1": "tripped"
+          },
+          "support_arrivals": [],
+          "trapped": {
+            "A": 13,
+            "B": 49,
+            "C": 44,
+            "D": 257,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          }
+        },
+        "RM": {
+          "accumulators": {
+            "critical_outage_rounds": 7,
+            "depth_time_sum": 2.0175,
+            "resource_waste": 0,
+            "road_closure_rounds": 36,
+            "untreated_trapped_total": 843
+          },
+          "alert_level": 3,
+          "casualties": 0,
+          "depth": {
+            "A": 0.205,
+            "B": 0.9,
+            "C": 1.0,
+            "D": 0.6,
+            "H": 0.95,
+            "J1": 0.8,
+            "J2": 1.0,
+            "M": 1.0,
+            "P1": 0.7,
+            "S1": 1.05,
+            "S2": 1.05,
+            "SS1": 0.9
+          },
+          "evacuated": {
+            "A": 0,
+            "B": 7,
+            "C": 0,
+            "D": 30,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          },
+          "hospital_power": {
+            "H": "grid"
+          },
+          "patients": 0,
+          "pump_powered": {
+            "P1": false
+          },
+          "rain": 20.0,
+          "resources": {
+            "ambulances": 2,
+            "pumps": 1,
+            "repair_crews": 0,
+            "rescue_teams": 2,
+            "shelters": 1,
+            "supplies": 500,
+            "support_requests": 2,
+            "traffic_units": 1
+          },
+          "road_closed": {
+            "R2": true,
+            "R4": true,
+            "U": true
+          },
+          "road_passable": {
+            "R1": false,
+            "R10": true,
+            "R11": true,
+            "R12": false,
+            "R13": false,
+            "R14": false,
+            "R15": false,
+            "R16": false,
+            "R17": false,
+            "R18": true,
+            "R19": true,
+            "R2": false,
+            "R20": true,
+            "R21": true,
+            "R22": true,
+            "R3": false,
+            "R4": false,
+            "R5": false,
+            "R6": true,
+            "R7": true,
+            "R8": true,
+            "R9": true,
+            "U": false
+          },
+          "round": 4,
+          "shelter_occupancy": {
+            "S1": 0,
+            "S2": 0
+          },
+          "shelter_status": {
+            "S1": "open",
+            "S2": "closed"
+          },
+          "substation_status": {
+            "SS1": "on"
+          },
+          "support_arrivals": [],
+          "trapped": {
+            "A": 13,
+            "B": 49,
+            "C": 44,
+            "D": 257,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          }
+        }
+      }
+    },
+    {
+      "seed": 10,
+      "same_round_start_world": true,
+      "same_candidate_proposals": true,
+      "executed": {
+        "RR": [
+          {
+            "action": "power_control",
+            "agent": "能源",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": "cut",
+            "proposal_id": "r4-ENERGY-11",
+            "rationale": "",
+            "target": "SS1"
+          },
+          {
+            "action": "road_control",
+            "agent": "交通",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": "close",
+            "proposal_id": "r4-TRAFFIC-22",
+            "rationale": "",
+            "target": "R13"
+          }
+        ],
+        "RM": [
+          {
+            "action": "power_control",
+            "agent": "能源",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": "restore",
+            "proposal_id": "r4-ENERGY-9",
+            "rationale": "",
+            "target": "H"
+          }
+        ]
+      },
+      "state_after": {
+        "RR": {
+          "accumulators": {
+            "critical_outage_rounds": 9,
+            "depth_time_sum": 2.0175,
+            "resource_waste": 0,
+            "road_closure_rounds": 36,
+            "untreated_trapped_total": 843
+          },
+          "alert_level": 3,
+          "casualties": 0,
+          "depth": {
+            "A": 0.205,
+            "B": 0.9,
+            "C": 1.0,
+            "D": 0.6,
+            "H": 0.95,
+            "J1": 0.8,
+            "J2": 1.0,
+            "M": 1.0,
+            "P1": 0.7,
+            "S1": 1.05,
+            "S2": 1.05,
+            "SS1": 0.9
+          },
+          "evacuated": {
+            "A": 0,
+            "B": 7,
+            "C": 0,
+            "D": 30,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          },
+          "hospital_power": {
+            "H": "off"
+          },
+          "patients": 0,
+          "pump_powered": {
+            "P1": false
+          },
+          "rain": 20.0,
+          "resources": {
+            "ambulances": 2,
+            "pumps": 1,
+            "repair_crews": 1,
+            "rescue_teams": 2,
+            "shelters": 1,
+            "supplies": 500,
+            "support_requests": 2,
+            "traffic_units": 0
+          },
+          "road_closed": {
+            "R13": true,
+            "R2": true,
+            "R4": true,
+            "U": true
+          },
+          "road_passable": {
+            "R1": false,
+            "R10": true,
+            "R11": true,
+            "R12": false,
+            "R13": false,
+            "R14": false,
+            "R15": false,
+            "R16": false,
+            "R17": false,
+            "R18": true,
+            "R19": true,
+            "R2": false,
+            "R20": true,
+            "R21": true,
+            "R22": true,
+            "R3": false,
+            "R4": false,
+            "R5": false,
+            "R6": true,
+            "R7": true,
+            "R8": true,
+            "R9": true,
+            "U": false
+          },
+          "round": 4,
+          "shelter_occupancy": {
+            "S1": 0,
+            "S2": 0
+          },
+          "shelter_status": {
+            "S1": "open",
+            "S2": "closed"
+          },
+          "substation_status": {
+            "SS1": "tripped"
+          },
+          "support_arrivals": [],
+          "trapped": {
+            "A": 13,
+            "B": 49,
+            "C": 44,
+            "D": 257,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          }
+        },
+        "RM": {
+          "accumulators": {
+            "critical_outage_rounds": 7,
+            "depth_time_sum": 2.0175,
+            "resource_waste": 0,
+            "road_closure_rounds": 36,
+            "untreated_trapped_total": 843
+          },
+          "alert_level": 3,
+          "casualties": 0,
+          "depth": {
+            "A": 0.205,
+            "B": 0.9,
+            "C": 1.0,
+            "D": 0.6,
+            "H": 0.95,
+            "J1": 0.8,
+            "J2": 1.0,
+            "M": 1.0,
+            "P1": 0.7,
+            "S1": 1.05,
+            "S2": 1.05,
+            "SS1": 0.9
+          },
+          "evacuated": {
+            "A": 0,
+            "B": 7,
+            "C": 0,
+            "D": 30,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          },
+          "hospital_power": {
+            "H": "grid"
+          },
+          "patients": 0,
+          "pump_powered": {
+            "P1": false
+          },
+          "rain": 20.0,
+          "resources": {
+            "ambulances": 2,
+            "pumps": 1,
+            "repair_crews": 0,
+            "rescue_teams": 2,
+            "shelters": 1,
+            "supplies": 500,
+            "support_requests": 2,
+            "traffic_units": 1
+          },
+          "road_closed": {
+            "R2": true,
+            "R4": true,
+            "U": true
+          },
+          "road_passable": {
+            "R1": false,
+            "R10": true,
+            "R11": true,
+            "R12": false,
+            "R13": false,
+            "R14": false,
+            "R15": false,
+            "R16": false,
+            "R17": false,
+            "R18": true,
+            "R19": true,
+            "R2": false,
+            "R20": true,
+            "R21": true,
+            "R22": true,
+            "R3": false,
+            "R4": false,
+            "R5": false,
+            "R6": true,
+            "R7": true,
+            "R8": true,
+            "R9": true,
+            "U": false
+          },
+          "round": 4,
+          "shelter_occupancy": {
+            "S1": 0,
+            "S2": 0
+          },
+          "shelter_status": {
+            "S1": "open",
+            "S2": "closed"
+          },
+          "substation_status": {
+            "SS1": "on"
+          },
+          "support_arrivals": [],
+          "trapped": {
+            "A": 13,
+            "B": 49,
+            "C": 44,
+            "D": 257,
+            "H": 0,
+            "J1": 0,
+            "J2": 0,
+            "M": 0,
+            "P1": 0,
+            "S1": 0,
+            "S2": 0,
+            "SS1": 0
+          }
+        }
+      }
+    }
+  ]
+}

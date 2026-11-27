@@ -1,0 +1,16 @@
+{
+  "complete_trajectories": 80,
+  "rounds": 8,
+  "controlled_rounds": 7,
+  "replay_ok": true,
+  "warmup_equality_verified": true,
+  "positive_physical_exposures_verified": 60,
+  "canonical_actions_checked": 800,
+  "base_model_calls": 1120,
+  "model_responses": 1120,
+  "final_semantic_failures": 0,
+  "received_tokens_completed": 3332724,
+  "abandoned_attempts": [],
+  "all_received_tokens": 3332724,
+  "mock": false
+}

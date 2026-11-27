@@ -1,0 +1,113 @@
+{
+  "exploratory_posthoc": true,
+  "reason": "Test missing depot-reopening candidates after observing the formal road-response gap",
+  "jobs": [
+    {
+      "seed": 21,
+      "condition": "RF",
+      "incident": "none"
+    },
+    {
+      "seed": 21,
+      "condition": "RF",
+      "incident": "road"
+    },
+    {
+      "seed": 21,
+      "condition": "RS",
+      "incident": "none"
+    },
+    {
+      "seed": 21,
+      "condition": "RS",
+      "incident": "road"
+    },
+    {
+      "seed": 22,
+      "condition": "RF",
+      "incident": "none"
+    },
+    {
+      "seed": 22,
+      "condition": "RF",
+      "incident": "road"
+    },
+    {
+      "seed": 22,
+      "condition": "RS",
+      "incident": "none"
+    },
+    {
+      "seed": 22,
+      "condition": "RS",
+      "incident": "road"
+    },
+    {
+      "seed": 23,
+      "condition": "RF",
+      "incident": "none"
+    },
+    {
+      "seed": 23,
+      "condition": "RF",
+      "incident": "road"
+    },
+    {
+      "seed": 23,
+      "condition": "RS",
+      "incident": "none"
+    },
+    {
+      "seed": 23,
+      "condition": "RS",
+      "incident": "road"
+    },
+    {
+      "seed": 24,
+      "condition": "RF",
+      "incident": "none"
+    },
+    {
+      "seed": 24,
+      "condition": "RF",
+      "incident": "road"
+    },
+    {
+      "seed": 24,
+      "condition": "RS",
+      "incident": "none"
+    },
+    {
+      "seed": 24,
+      "condition": "RS",
+      "incident": "road"
+    },
+    {
+      "seed": 25,
+      "condition": "RF",
+      "incident": "none"
+    },
+    {
+      "seed": 25,
+      "condition": "RF",
+      "incident": "road"
+    },
+    {
+      "seed": 25,
+      "condition": "RS",
+      "incident": "none"
+    },
+    {
+      "seed": 25,
+      "condition": "RS",
+      "incident": "road"
+    }
+  ],
+  "source_manifest_sha256": "4e878b9d94e06809e2f8dd189508b8a33409ffc40c976c37a32e0aefc515ecb5",
+  "source_analysis_sha256": "01635161df33d90f58a1b0769bc9212ea66eb7df6a23499fd483212c0b8fb04f",
+  "source_script_sha256": "8eff2ba5af4a5f3b2ea200ef91c6256394646463e1c4aae1d002abd5b9bfb743",
+  "intervention": "If M-D disconnected, replace traffic proposals with one legal amount=1 opening R21/R22, then retain at most one original traffic proposal; all other roles unchanged.",
+  "candidate_cap_per_role": 2,
+  "final_action_cap": 4,
+  "new_model_calls": 0
+}

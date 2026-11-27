@@ -1,0 +1,11 @@
+condition,seed,recovery_minutes,recovery_censored,never_worse_than_none
+RF,21,45,False,False
+RF,22,45,False,False
+RF,23,45,False,False
+RF,24,45,False,False
+RF,25,45,False,False
+RS,21,15,False,True
+RS,22,15,False,True
+RS,23,15,False,True
+RS,24,15,False,True
+RS,25,15,False,True

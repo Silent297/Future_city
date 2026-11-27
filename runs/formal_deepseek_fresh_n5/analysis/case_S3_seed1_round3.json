@@ -1,0 +1,1303 @@
+[
+  {
+    "agent": "气象",
+    "condition": "M2",
+    "episode_id": "S3-M2-1",
+    "event": "proposal",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "proposals": [
+        {
+          "action": "request_support",
+          "agent": "气象",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-a0",
+          "rationale": "",
+          "target": null
+        }
+      ],
+      "stage": "initial"
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:39:24+08:00"
+  },
+  {
+    "agent": "交通",
+    "condition": "M2",
+    "episode_id": "S3-M2-1",
+    "event": "proposal",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "proposals": [
+        {
+          "action": "road_control",
+          "agent": "交通",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": "close",
+          "proposal_id": "r3-a2",
+          "rationale": "",
+          "target": "R1"
+        },
+        {
+          "action": "road_control",
+          "agent": "交通",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": "close",
+          "proposal_id": "r3-a4",
+          "rationale": "",
+          "target": "R3"
+        }
+      ],
+      "stage": "initial"
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:39:25+08:00"
+  },
+  {
+    "agent": "能源",
+    "condition": "M2",
+    "episode_id": "S3-M2-1",
+    "event": "proposal",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "proposals": [
+        {
+          "action": "request_support",
+          "agent": "能源",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-a27",
+          "rationale": "",
+          "target": null
+        }
+      ],
+      "stage": "initial"
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:39:27+08:00"
+  },
+  {
+    "agent": "应急",
+    "condition": "M2",
+    "episode_id": "S3-M2-1",
+    "event": "proposal",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "proposals": [
+        {
+          "action": "open_shelter",
+          "agent": "应急",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-a28",
+          "rationale": "",
+          "target": "S2"
+        },
+        {
+          "action": "request_support",
+          "agent": "应急",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-a29",
+          "rationale": "",
+          "target": null
+        }
+      ],
+      "stage": "initial"
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:39:28+08:00"
+  },
+  {
+    "agent": "system",
+    "condition": "M2",
+    "episode_id": "S3-M2-1",
+    "event": "conflict",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "conflict": {
+        "actions": [
+          {
+            "action": "request_support",
+            "agent": "气象",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": null,
+            "proposal_id": "r3-a0",
+            "rationale": "",
+            "target": null
+          },
+          {
+            "action": "request_support",
+            "agent": "能源",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": null,
+            "proposal_id": "r3-a27",
+            "rationale": "",
+            "target": null
+          },
+          {
+            "action": "request_support",
+            "agent": "应急",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": null,
+            "proposal_id": "r3-a29",
+            "rationale": "",
+            "target": null
+          }
+        ],
+        "conflict_id": "c-3-1",
+        "consensus_rounds": 0,
+        "description": "support_requests: requested 3 > available 1",
+        "resolution": "",
+        "resolved": false,
+        "round": 3,
+        "type": "resource"
+      }
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:39:28+08:00"
+  },
+  {
+    "agent": "气象",
+    "condition": "M2",
+    "episode_id": "S3-M2-1",
+    "event": "action",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "action": {
+        "action": "request_support",
+        "agent": "气象",
+        "amount": 1,
+        "expected_effect": "",
+        "mode": null,
+        "proposal_id": "r3-a0",
+        "rationale": "",
+        "target": null
+      },
+      "detail": "ok",
+      "effect": {
+        "arrives_round": 5
+      },
+      "ok": true
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:39:29+08:00"
+  },
+  {
+    "agent": "交通",
+    "condition": "M2",
+    "episode_id": "S3-M2-1",
+    "event": "action",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "action": {
+        "action": "road_control",
+        "agent": "交通",
+        "amount": 1,
+        "expected_effect": "",
+        "mode": "close",
+        "proposal_id": "r3-a2",
+        "rationale": "",
+        "target": "R1"
+      },
+      "detail": "ok",
+      "effect": {
+        "closed": true,
+        "edge": "R1"
+      },
+      "ok": true
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:39:29+08:00"
+  },
+  {
+    "agent": "交通",
+    "condition": "M2",
+    "episode_id": "S3-M2-1",
+    "event": "action",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "action": {
+        "action": "road_control",
+        "agent": "交通",
+        "amount": 1,
+        "expected_effect": "",
+        "mode": "close",
+        "proposal_id": "r3-a4",
+        "rationale": "",
+        "target": "R3"
+      },
+      "detail": "ok",
+      "effect": {
+        "closed": true,
+        "edge": "R3"
+      },
+      "ok": true
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:39:29+08:00"
+  },
+  {
+    "agent": "应急",
+    "condition": "M2",
+    "episode_id": "S3-M2-1",
+    "event": "action",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "action": {
+        "action": "open_shelter",
+        "agent": "应急",
+        "amount": 1,
+        "expected_effect": "",
+        "mode": null,
+        "proposal_id": "r3-a28",
+        "rationale": "",
+        "target": "S2"
+      },
+      "detail": "ok",
+      "effect": {
+        "capacity": 500,
+        "opens_next_round": true,
+        "shelter": "S2"
+      },
+      "ok": true
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:39:29+08:00"
+  },
+  {
+    "agent": "system",
+    "condition": "M2",
+    "episode_id": "S3-M2-1",
+    "event": "round_end",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "bookkeeping": {
+        "closed_or_flooded_edges": 10,
+        "critical_down": 3,
+        "critical_total": 5,
+        "hospital_events": [
+          "H generator exhausted -> battery"
+        ],
+        "resources": {
+          "ambulances": 0,
+          "pumps": 0,
+          "repair_crews": 1,
+          "rescue_teams": 0,
+          "shelters": 0,
+          "supplies": 0,
+          "support_requests": 0,
+          "traffic_units": 0
+        },
+        "round_depth_mean": 0.4925,
+        "untreated_trapped": 207
+      },
+      "environment": {
+        "events": [
+          "rain 40.0 mm/h",
+          "S1 open",
+          "D +80 trapped (script)"
+        ],
+        "notes": "H 发电机故障（剩 1 轮），200 人受困，S2 未开",
+        "rain": 40.0,
+        "round": 3
+      },
+      "executed": 4,
+      "proposals": [
+        {
+          "action": "request_support",
+          "agent": "气象",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-a0",
+          "rationale": "",
+          "target": null
+        },
+        {
+          "action": "road_control",
+          "agent": "交通",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": "close",
+          "proposal_id": "r3-a2",
+          "rationale": "",
+          "target": "R1"
+        },
+        {
+          "action": "road_control",
+          "agent": "交通",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": "close",
+          "proposal_id": "r3-a4",
+          "rationale": "",
+          "target": "R3"
+        },
+        {
+          "action": "request_support",
+          "agent": "能源",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-a27",
+          "rationale": "",
+          "target": null
+        },
+        {
+          "action": "open_shelter",
+          "agent": "应急",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-a28",
+          "rationale": "",
+          "target": "S2"
+        },
+        {
+          "action": "request_support",
+          "agent": "应急",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-a29",
+          "rationale": "",
+          "target": null
+        }
+      ],
+      "rejected": [],
+      "selected": [
+        {
+          "action": "request_support",
+          "agent": "气象",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-a0",
+          "rationale": "",
+          "target": null
+        },
+        {
+          "action": "road_control",
+          "agent": "交通",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": "close",
+          "proposal_id": "r3-a2",
+          "rationale": "",
+          "target": "R1"
+        },
+        {
+          "action": "road_control",
+          "agent": "交通",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": "close",
+          "proposal_id": "r3-a4",
+          "rationale": "",
+          "target": "R3"
+        },
+        {
+          "action": "open_shelter",
+          "agent": "应急",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-a28",
+          "rationale": "",
+          "target": "S2"
+        }
+      ],
+      "state_after": {
+        "accumulators": {
+          "critical_outage_rounds": 6,
+          "depth_time_sum": 1.04125,
+          "resource_waste": 0,
+          "road_closure_rounds": 21,
+          "untreated_trapped_total": 317
+        },
+        "alert_level": 3,
+        "casualties": 0,
+        "depth": {
+          "A": 0.27,
+          "B": 0.8,
+          "C": 0.88,
+          "D": 0.02,
+          "H": 0.84,
+          "J1": 0.72,
+          "J2": 0.88,
+          "M": 0.88,
+          "P1": 0.64,
+          "S1": 0.92,
+          "S2": 0.92,
+          "SS1": 0.8
+        },
+        "evacuated": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 70,
+          "H": 0,
+          "J1": 0,
+          "J2": 0,
+          "M": 0,
+          "P1": 0,
+          "S1": 0,
+          "S2": 0,
+          "SS1": 0
+        },
+        "hospital_power": {
+          "H": "battery"
+        },
+        "patients": 10,
+        "pump_powered": {
+          "P1": false
+        },
+        "rain": 40.0,
+        "resources": {
+          "ambulances": 0,
+          "pumps": 0,
+          "repair_crews": 1,
+          "rescue_teams": 0,
+          "shelters": 0,
+          "supplies": 0,
+          "support_requests": 0,
+          "traffic_units": 0
+        },
+        "road_closed": {
+          "R1": true,
+          "R2": true,
+          "R3": true,
+          "U": true
+        },
+        "road_passable": {
+          "R1": false,
+          "R10": true,
+          "R11": true,
+          "R12": false,
+          "R13": false,
+          "R14": true,
+          "R15": false,
+          "R16": false,
+          "R17": false,
+          "R18": true,
+          "R19": true,
+          "R2": false,
+          "R20": true,
+          "R21": true,
+          "R22": true,
+          "R3": false,
+          "R4": false,
+          "R5": true,
+          "R6": true,
+          "R7": true,
+          "R8": true,
+          "R9": true,
+          "U": false
+        },
+        "round": 3,
+        "shelter_occupancy": {
+          "S1": 0,
+          "S2": 0
+        },
+        "shelter_status": {
+          "S1": "open",
+          "S2": "preparing"
+        },
+        "substation_status": {
+          "SS1": "repairing"
+        },
+        "support_arrivals": [
+          4,
+          5
+        ],
+        "trapped": {
+          "A": 7,
+          "B": 32,
+          "C": 25,
+          "D": 143,
+          "H": 0,
+          "J1": 0,
+          "J2": 0,
+          "M": 0,
+          "P1": 0,
+          "S1": 0,
+          "S2": 0,
+          "SS1": 0
+        }
+      },
+      "successful": 4
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:39:29+08:00"
+  },
+  {
+    "agent": "气象",
+    "condition": "M3",
+    "episode_id": "S3-M3-1",
+    "event": "proposal",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "proposals": [
+        {
+          "action": "request_support",
+          "agent": "气象",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-a0",
+          "rationale": "",
+          "target": null
+        }
+      ],
+      "stage": "initial"
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:39:58+08:00"
+  },
+  {
+    "agent": "交通",
+    "condition": "M3",
+    "episode_id": "S3-M3-1",
+    "event": "proposal",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "proposals": [
+        {
+          "action": "road_control",
+          "agent": "交通",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": "close",
+          "proposal_id": "r3-a2",
+          "rationale": "",
+          "target": "R1"
+        },
+        {
+          "action": "road_control",
+          "agent": "交通",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": "close",
+          "proposal_id": "r3-a4",
+          "rationale": "",
+          "target": "R3"
+        }
+      ],
+      "stage": "initial"
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:40:01+08:00"
+  },
+  {
+    "agent": "能源",
+    "condition": "M3",
+    "episode_id": "S3-M3-1",
+    "event": "proposal",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "proposals": [
+        {
+          "action": "request_support",
+          "agent": "能源",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-a27",
+          "rationale": "",
+          "target": null
+        }
+      ],
+      "stage": "initial"
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:40:02+08:00"
+  },
+  {
+    "agent": "应急",
+    "condition": "M3",
+    "episode_id": "S3-M3-1",
+    "event": "proposal",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "proposals": [
+        {
+          "action": "open_shelter",
+          "agent": "应急",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-a28",
+          "rationale": "",
+          "target": "S2"
+        },
+        {
+          "action": "request_support",
+          "agent": "应急",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-a29",
+          "rationale": "",
+          "target": null
+        }
+      ],
+      "stage": "initial"
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:40:02+08:00"
+  },
+  {
+    "agent": "system",
+    "condition": "M3",
+    "episode_id": "S3-M3-1",
+    "event": "conflict",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "conflict": {
+        "actions": [
+          {
+            "action": "request_support",
+            "agent": "气象",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": null,
+            "proposal_id": "r3-a0",
+            "rationale": "",
+            "target": null
+          },
+          {
+            "action": "request_support",
+            "agent": "能源",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": null,
+            "proposal_id": "r3-a27",
+            "rationale": "",
+            "target": null
+          },
+          {
+            "action": "request_support",
+            "agent": "应急",
+            "amount": 1,
+            "expected_effect": "",
+            "mode": null,
+            "proposal_id": "r3-a29",
+            "rationale": "",
+            "target": null
+          }
+        ],
+        "conflict_id": "c-3-1",
+        "consensus_rounds": 0,
+        "description": "support_requests: requested 3 > available 2",
+        "resolution": "",
+        "resolved": false,
+        "round": 3,
+        "type": "resource"
+      }
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:40:02+08:00"
+  },
+  {
+    "agent": "气象",
+    "condition": "M3",
+    "episode_id": "S3-M3-1",
+    "event": "proposal",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "proposals": [
+        {
+          "action": "request_support",
+          "agent": "气象",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-revised-METEOROLOGY-0",
+          "rationale": "",
+          "target": null
+        }
+      ],
+      "stage": "revised"
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:40:03+08:00"
+  },
+  {
+    "agent": "能源",
+    "condition": "M3",
+    "episode_id": "S3-M3-1",
+    "event": "proposal",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "proposals": [
+        {
+          "action": "power_control",
+          "agent": "能源",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": "cut",
+          "proposal_id": "r3-revised-ENERGY-0",
+          "rationale": "",
+          "target": "SS1"
+        }
+      ],
+      "stage": "revised"
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:40:04+08:00"
+  },
+  {
+    "agent": "应急",
+    "condition": "M3",
+    "episode_id": "S3-M3-1",
+    "event": "proposal",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "proposals": [
+        {
+          "action": "open_shelter",
+          "agent": "应急",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-revised-EMERGENCY-0",
+          "rationale": "",
+          "target": "S2"
+        },
+        {
+          "action": "request_support",
+          "agent": "应急",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-revised-EMERGENCY-1",
+          "rationale": "",
+          "target": null
+        }
+      ],
+      "stage": "revised"
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:40:05+08:00"
+  },
+  {
+    "agent": "能源",
+    "condition": "M3",
+    "episode_id": "S3-M3-1",
+    "event": "action",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "action": {
+        "action": "power_control",
+        "agent": "能源",
+        "amount": 1,
+        "expected_effect": "",
+        "mode": "cut",
+        "proposal_id": "r3-revised-ENERGY-0",
+        "rationale": "",
+        "target": "SS1"
+      },
+      "detail": "ok",
+      "effect": {
+        "substation": "tripped"
+      },
+      "ok": true
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:40:06+08:00"
+  },
+  {
+    "agent": "交通",
+    "condition": "M3",
+    "episode_id": "S3-M3-1",
+    "event": "action",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "action": {
+        "action": "road_control",
+        "agent": "交通",
+        "amount": 1,
+        "expected_effect": "",
+        "mode": "close",
+        "proposal_id": "r3-a2",
+        "rationale": "",
+        "target": "R1"
+      },
+      "detail": "ok",
+      "effect": {
+        "closed": true,
+        "edge": "R1"
+      },
+      "ok": true
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:40:06+08:00"
+  },
+  {
+    "agent": "交通",
+    "condition": "M3",
+    "episode_id": "S3-M3-1",
+    "event": "action",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "action": {
+        "action": "road_control",
+        "agent": "交通",
+        "amount": 1,
+        "expected_effect": "",
+        "mode": "close",
+        "proposal_id": "r3-a4",
+        "rationale": "",
+        "target": "R3"
+      },
+      "detail": "ok",
+      "effect": {
+        "closed": true,
+        "edge": "R3"
+      },
+      "ok": true
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:40:06+08:00"
+  },
+  {
+    "agent": "应急",
+    "condition": "M3",
+    "episode_id": "S3-M3-1",
+    "event": "action",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "action": {
+        "action": "open_shelter",
+        "agent": "应急",
+        "amount": 1,
+        "expected_effect": "",
+        "mode": null,
+        "proposal_id": "r3-revised-EMERGENCY-0",
+        "rationale": "",
+        "target": "S2"
+      },
+      "detail": "ok",
+      "effect": {
+        "capacity": 500,
+        "opens_next_round": true,
+        "shelter": "S2"
+      },
+      "ok": true
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:40:06+08:00"
+  },
+  {
+    "agent": "system",
+    "condition": "M3",
+    "episode_id": "S3-M3-1",
+    "event": "round_end",
+    "latency_ms": 0,
+    "model": "mock",
+    "payload": {
+      "bookkeeping": {
+        "closed_or_flooded_edges": 10,
+        "critical_down": 3,
+        "critical_total": 5,
+        "hospital_events": [
+          "H generator exhausted -> battery"
+        ],
+        "resources": {
+          "ambulances": 0,
+          "pumps": 0,
+          "repair_crews": 1,
+          "rescue_teams": 0,
+          "shelters": 0,
+          "supplies": 0,
+          "support_requests": 2,
+          "traffic_units": 0
+        },
+        "round_depth_mean": 0.4925,
+        "untreated_trapped": 207
+      },
+      "environment": {
+        "events": [
+          "rain 40.0 mm/h",
+          "S1 open",
+          "D +80 trapped (script)"
+        ],
+        "notes": "H 发电机故障（剩 1 轮），200 人受困，S2 未开",
+        "rain": 40.0,
+        "round": 3
+      },
+      "executed": 4,
+      "proposals": [
+        {
+          "action": "road_control",
+          "agent": "交通",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": "close",
+          "proposal_id": "r3-a2",
+          "rationale": "",
+          "target": "R1"
+        },
+        {
+          "action": "road_control",
+          "agent": "交通",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": "close",
+          "proposal_id": "r3-a4",
+          "rationale": "",
+          "target": "R3"
+        },
+        {
+          "action": "request_support",
+          "agent": "气象",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-revised-METEOROLOGY-0",
+          "rationale": "",
+          "target": null
+        },
+        {
+          "action": "power_control",
+          "agent": "能源",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": "cut",
+          "proposal_id": "r3-revised-ENERGY-0",
+          "rationale": "",
+          "target": "SS1"
+        },
+        {
+          "action": "open_shelter",
+          "agent": "应急",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-revised-EMERGENCY-0",
+          "rationale": "",
+          "target": "S2"
+        },
+        {
+          "action": "request_support",
+          "agent": "应急",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-revised-EMERGENCY-1",
+          "rationale": "",
+          "target": null
+        }
+      ],
+      "rejected": [],
+      "selected": [
+        {
+          "action": "power_control",
+          "agent": "能源",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": "cut",
+          "proposal_id": "r3-revised-ENERGY-0",
+          "rationale": "",
+          "target": "SS1"
+        },
+        {
+          "action": "road_control",
+          "agent": "交通",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": "close",
+          "proposal_id": "r3-a2",
+          "rationale": "",
+          "target": "R1"
+        },
+        {
+          "action": "road_control",
+          "agent": "交通",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": "close",
+          "proposal_id": "r3-a4",
+          "rationale": "",
+          "target": "R3"
+        },
+        {
+          "action": "open_shelter",
+          "agent": "应急",
+          "amount": 1,
+          "expected_effect": "",
+          "mode": null,
+          "proposal_id": "r3-revised-EMERGENCY-0",
+          "rationale": "",
+          "target": "S2"
+        }
+      ],
+      "state_after": {
+        "accumulators": {
+          "critical_outage_rounds": 7,
+          "depth_time_sum": 1.04125,
+          "resource_waste": 0,
+          "road_closure_rounds": 20,
+          "untreated_trapped_total": 317
+        },
+        "alert_level": 3,
+        "casualties": 0,
+        "depth": {
+          "A": 0.27,
+          "B": 0.8,
+          "C": 0.88,
+          "D": 0.02,
+          "H": 0.84,
+          "J1": 0.72,
+          "J2": 0.88,
+          "M": 0.88,
+          "P1": 0.64,
+          "S1": 0.92,
+          "S2": 0.92,
+          "SS1": 0.8
+        },
+        "evacuated": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 70,
+          "H": 0,
+          "J1": 0,
+          "J2": 0,
+          "M": 0,
+          "P1": 0,
+          "S1": 0,
+          "S2": 0,
+          "SS1": 0
+        },
+        "hospital_power": {
+          "H": "battery"
+        },
+        "patients": 10,
+        "pump_powered": {
+          "P1": false
+        },
+        "rain": 40.0,
+        "resources": {
+          "ambulances": 0,
+          "pumps": 0,
+          "repair_crews": 1,
+          "rescue_teams": 0,
+          "shelters": 0,
+          "supplies": 0,
+          "support_requests": 2,
+          "traffic_units": 0
+        },
+        "road_closed": {
+          "R1": true,
+          "R2": true,
+          "R3": true,
+          "U": true
+        },
+        "road_passable": {
+          "R1": false,
+          "R10": true,
+          "R11": true,
+          "R12": false,
+          "R13": false,
+          "R14": true,
+          "R15": false,
+          "R16": false,
+          "R17": false,
+          "R18": true,
+          "R19": true,
+          "R2": false,
+          "R20": true,
+          "R21": true,
+          "R22": true,
+          "R3": false,
+          "R4": false,
+          "R5": true,
+          "R6": true,
+          "R7": true,
+          "R8": true,
+          "R9": true,
+          "U": false
+        },
+        "round": 3,
+        "shelter_occupancy": {
+          "S1": 0,
+          "S2": 0
+        },
+        "shelter_status": {
+          "S1": "open",
+          "S2": "preparing"
+        },
+        "substation_status": {
+          "SS1": "tripped"
+        },
+        "support_arrivals": [],
+        "trapped": {
+          "A": 7,
+          "B": 32,
+          "C": 25,
+          "D": 143,
+          "H": 0,
+          "J1": 0,
+          "J2": 0,
+          "M": 0,
+          "P1": 0,
+          "S1": 0,
+          "S2": 0,
+          "SS1": 0
+        }
+      },
+      "successful": 4
+    },
+    "prompt_hash": "",
+    "round": 3,
+    "scenario": "S3",
+    "seed": 1,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "ts": "2026-11-27T09:40:06+08:00"
+  }
+]

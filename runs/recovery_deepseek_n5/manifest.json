@@ -1,0 +1,870 @@
+{
+  "version": "recovery-v1",
+  "jobs": [
+    {
+      "id": "recovery-pump-RS-23",
+      "condition": "RS",
+      "incident": "pump",
+      "seed": 23,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-23.json"
+    },
+    {
+      "id": "recovery-road-MS-23",
+      "condition": "MS",
+      "incident": "road",
+      "seed": 23,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-23.json"
+    },
+    {
+      "id": "recovery-demand-RS-25",
+      "condition": "RS",
+      "incident": "demand",
+      "seed": 25,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-25.json"
+    },
+    {
+      "id": "recovery-demand-MS-21",
+      "condition": "MS",
+      "incident": "demand",
+      "seed": 21,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-21.json"
+    },
+    {
+      "id": "recovery-demand-MS-25",
+      "condition": "MS",
+      "incident": "demand",
+      "seed": 25,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-25.json"
+    },
+    {
+      "id": "recovery-demand-MS-22",
+      "condition": "MS",
+      "incident": "demand",
+      "seed": 22,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-22.json"
+    },
+    {
+      "id": "recovery-none-MS-25",
+      "condition": "MS",
+      "incident": "none",
+      "seed": 25,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-25.json"
+    },
+    {
+      "id": "recovery-pump-MS-25",
+      "condition": "MS",
+      "incident": "pump",
+      "seed": 25,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-25.json"
+    },
+    {
+      "id": "recovery-road-RF-21",
+      "condition": "RF",
+      "incident": "road",
+      "seed": 21,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-21.json"
+    },
+    {
+      "id": "recovery-road-RF-25",
+      "condition": "RF",
+      "incident": "road",
+      "seed": 25,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-25.json"
+    },
+    {
+      "id": "recovery-none-RS-25",
+      "condition": "RS",
+      "incident": "none",
+      "seed": 25,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-25.json"
+    },
+    {
+      "id": "recovery-none-RS-21",
+      "condition": "RS",
+      "incident": "none",
+      "seed": 21,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-21.json"
+    },
+    {
+      "id": "recovery-road-MF-23",
+      "condition": "MF",
+      "incident": "road",
+      "seed": 23,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-23.json"
+    },
+    {
+      "id": "recovery-none-RF-21",
+      "condition": "RF",
+      "incident": "none",
+      "seed": 21,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-21.json"
+    },
+    {
+      "id": "recovery-demand-MF-23",
+      "condition": "MF",
+      "incident": "demand",
+      "seed": 23,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-23.json"
+    },
+    {
+      "id": "recovery-pump-RS-24",
+      "condition": "RS",
+      "incident": "pump",
+      "seed": 24,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-24.json"
+    },
+    {
+      "id": "recovery-pump-RS-22",
+      "condition": "RS",
+      "incident": "pump",
+      "seed": 22,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-22.json"
+    },
+    {
+      "id": "recovery-none-MF-25",
+      "condition": "MF",
+      "incident": "none",
+      "seed": 25,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-25.json"
+    },
+    {
+      "id": "recovery-pump-RS-21",
+      "condition": "RS",
+      "incident": "pump",
+      "seed": 21,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-21.json"
+    },
+    {
+      "id": "recovery-demand-RF-25",
+      "condition": "RF",
+      "incident": "demand",
+      "seed": 25,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-25.json"
+    },
+    {
+      "id": "recovery-demand-RS-23",
+      "condition": "RS",
+      "incident": "demand",
+      "seed": 23,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-23.json"
+    },
+    {
+      "id": "recovery-none-RF-25",
+      "condition": "RF",
+      "incident": "none",
+      "seed": 25,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-25.json"
+    },
+    {
+      "id": "recovery-road-RS-21",
+      "condition": "RS",
+      "incident": "road",
+      "seed": 21,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-21.json"
+    },
+    {
+      "id": "recovery-demand-RF-22",
+      "condition": "RF",
+      "incident": "demand",
+      "seed": 22,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-22.json"
+    },
+    {
+      "id": "recovery-demand-RS-22",
+      "condition": "RS",
+      "incident": "demand",
+      "seed": 22,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-22.json"
+    },
+    {
+      "id": "recovery-pump-MS-24",
+      "condition": "MS",
+      "incident": "pump",
+      "seed": 24,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-24.json"
+    },
+    {
+      "id": "recovery-road-RF-22",
+      "condition": "RF",
+      "incident": "road",
+      "seed": 22,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-22.json"
+    },
+    {
+      "id": "recovery-none-RF-23",
+      "condition": "RF",
+      "incident": "none",
+      "seed": 23,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-23.json"
+    },
+    {
+      "id": "recovery-pump-RS-25",
+      "condition": "RS",
+      "incident": "pump",
+      "seed": 25,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-25.json"
+    },
+    {
+      "id": "recovery-pump-MF-25",
+      "condition": "MF",
+      "incident": "pump",
+      "seed": 25,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-25.json"
+    },
+    {
+      "id": "recovery-none-MS-23",
+      "condition": "MS",
+      "incident": "none",
+      "seed": 23,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-23.json"
+    },
+    {
+      "id": "recovery-none-RS-22",
+      "condition": "RS",
+      "incident": "none",
+      "seed": 22,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-22.json"
+    },
+    {
+      "id": "recovery-road-MF-25",
+      "condition": "MF",
+      "incident": "road",
+      "seed": 25,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-25.json"
+    },
+    {
+      "id": "recovery-road-RF-24",
+      "condition": "RF",
+      "incident": "road",
+      "seed": 24,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-24.json"
+    },
+    {
+      "id": "recovery-none-MF-24",
+      "condition": "MF",
+      "incident": "none",
+      "seed": 24,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-24.json"
+    },
+    {
+      "id": "recovery-pump-RF-25",
+      "condition": "RF",
+      "incident": "pump",
+      "seed": 25,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-25.json"
+    },
+    {
+      "id": "recovery-none-MF-23",
+      "condition": "MF",
+      "incident": "none",
+      "seed": 23,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-23.json"
+    },
+    {
+      "id": "recovery-none-MS-22",
+      "condition": "MS",
+      "incident": "none",
+      "seed": 22,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-22.json"
+    },
+    {
+      "id": "recovery-none-MF-21",
+      "condition": "MF",
+      "incident": "none",
+      "seed": 21,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-21.json"
+    },
+    {
+      "id": "recovery-road-RS-22",
+      "condition": "RS",
+      "incident": "road",
+      "seed": 22,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-22.json"
+    },
+    {
+      "id": "recovery-pump-RF-21",
+      "condition": "RF",
+      "incident": "pump",
+      "seed": 21,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-21.json"
+    },
+    {
+      "id": "recovery-pump-MS-22",
+      "condition": "MS",
+      "incident": "pump",
+      "seed": 22,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-22.json"
+    },
+    {
+      "id": "recovery-demand-MS-24",
+      "condition": "MS",
+      "incident": "demand",
+      "seed": 24,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-24.json"
+    },
+    {
+      "id": "recovery-pump-MF-22",
+      "condition": "MF",
+      "incident": "pump",
+      "seed": 22,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-22.json"
+    },
+    {
+      "id": "recovery-demand-RF-24",
+      "condition": "RF",
+      "incident": "demand",
+      "seed": 24,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-24.json"
+    },
+    {
+      "id": "recovery-road-RS-25",
+      "condition": "RS",
+      "incident": "road",
+      "seed": 25,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-25.json"
+    },
+    {
+      "id": "recovery-pump-MS-21",
+      "condition": "MS",
+      "incident": "pump",
+      "seed": 21,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-21.json"
+    },
+    {
+      "id": "recovery-pump-RF-23",
+      "condition": "RF",
+      "incident": "pump",
+      "seed": 23,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-23.json"
+    },
+    {
+      "id": "recovery-none-RS-23",
+      "condition": "RS",
+      "incident": "none",
+      "seed": 23,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-23.json"
+    },
+    {
+      "id": "recovery-demand-MS-23",
+      "condition": "MS",
+      "incident": "demand",
+      "seed": 23,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-23.json"
+    },
+    {
+      "id": "recovery-demand-RF-21",
+      "condition": "RF",
+      "incident": "demand",
+      "seed": 21,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-21.json"
+    },
+    {
+      "id": "recovery-none-RF-24",
+      "condition": "RF",
+      "incident": "none",
+      "seed": 24,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-24.json"
+    },
+    {
+      "id": "recovery-demand-RS-24",
+      "condition": "RS",
+      "incident": "demand",
+      "seed": 24,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-24.json"
+    },
+    {
+      "id": "recovery-road-MS-22",
+      "condition": "MS",
+      "incident": "road",
+      "seed": 22,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-22.json"
+    },
+    {
+      "id": "recovery-road-MS-21",
+      "condition": "MS",
+      "incident": "road",
+      "seed": 21,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-21.json"
+    },
+    {
+      "id": "recovery-demand-MF-24",
+      "condition": "MF",
+      "incident": "demand",
+      "seed": 24,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-24.json"
+    },
+    {
+      "id": "recovery-pump-RF-22",
+      "condition": "RF",
+      "incident": "pump",
+      "seed": 22,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-22.json"
+    },
+    {
+      "id": "recovery-none-MF-22",
+      "condition": "MF",
+      "incident": "none",
+      "seed": 22,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-22.json"
+    },
+    {
+      "id": "recovery-none-RF-22",
+      "condition": "RF",
+      "incident": "none",
+      "seed": 22,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-22.json"
+    },
+    {
+      "id": "recovery-pump-RF-24",
+      "condition": "RF",
+      "incident": "pump",
+      "seed": 24,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-24.json"
+    },
+    {
+      "id": "recovery-none-MS-21",
+      "condition": "MS",
+      "incident": "none",
+      "seed": 21,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-21.json"
+    },
+    {
+      "id": "recovery-pump-MF-24",
+      "condition": "MF",
+      "incident": "pump",
+      "seed": 24,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-24.json"
+    },
+    {
+      "id": "recovery-road-MS-25",
+      "condition": "MS",
+      "incident": "road",
+      "seed": 25,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-25.json"
+    },
+    {
+      "id": "recovery-road-MF-21",
+      "condition": "MF",
+      "incident": "road",
+      "seed": 21,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-21.json"
+    },
+    {
+      "id": "recovery-road-RF-23",
+      "condition": "RF",
+      "incident": "road",
+      "seed": 23,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-23.json"
+    },
+    {
+      "id": "recovery-pump-MF-23",
+      "condition": "MF",
+      "incident": "pump",
+      "seed": 23,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-23.json"
+    },
+    {
+      "id": "recovery-pump-MS-23",
+      "condition": "MS",
+      "incident": "pump",
+      "seed": 23,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-23.json"
+    },
+    {
+      "id": "recovery-demand-MF-22",
+      "condition": "MF",
+      "incident": "demand",
+      "seed": 22,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-22.json"
+    },
+    {
+      "id": "recovery-demand-MF-21",
+      "condition": "MF",
+      "incident": "demand",
+      "seed": 21,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-21.json"
+    },
+    {
+      "id": "recovery-road-MF-22",
+      "condition": "MF",
+      "incident": "road",
+      "seed": 22,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-22.json"
+    },
+    {
+      "id": "recovery-demand-RF-23",
+      "condition": "RF",
+      "incident": "demand",
+      "seed": 23,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-23.json"
+    },
+    {
+      "id": "recovery-pump-MF-21",
+      "condition": "MF",
+      "incident": "pump",
+      "seed": 21,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-21.json"
+    },
+    {
+      "id": "recovery-road-RS-24",
+      "condition": "RS",
+      "incident": "road",
+      "seed": 24,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-24.json"
+    },
+    {
+      "id": "recovery-none-RS-24",
+      "condition": "RS",
+      "incident": "none",
+      "seed": 24,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-24.json"
+    },
+    {
+      "id": "recovery-demand-RS-21",
+      "condition": "RS",
+      "incident": "demand",
+      "seed": 21,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-21.json"
+    },
+    {
+      "id": "recovery-road-MF-24",
+      "condition": "MF",
+      "incident": "road",
+      "seed": 24,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-24.json"
+    },
+    {
+      "id": "recovery-demand-MF-25",
+      "condition": "MF",
+      "incident": "demand",
+      "seed": 25,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-25.json"
+    },
+    {
+      "id": "recovery-road-MS-24",
+      "condition": "MS",
+      "incident": "road",
+      "seed": 24,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-24.json"
+    },
+    {
+      "id": "recovery-road-RS-23",
+      "condition": "RS",
+      "incident": "road",
+      "seed": 23,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-23.json"
+    },
+    {
+      "id": "recovery-none-MS-24",
+      "condition": "MS",
+      "incident": "none",
+      "seed": 24,
+      "scenario": "S3",
+      "scenario_file": "variants/recovery-24.json"
+    }
+  ],
+  "seeds": [
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "repeats": 5,
+  "mock": false,
+  "model": "deepseek-v4.1-flash-1017",
+  "thinking": "disabled",
+  "temperature": 0,
+  "max_tokens": 3000,
+  "concurrency": 2,
+  "rounds": 8,
+  "controlled_rounds": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "base_model_calls": 1120,
+  "incident_round": 2,
+  "shared_scripted_warmup": true,
+  "decision_failure": "empty",
+  "candidate_cap_per_role": 2,
+  "final_action_cap": 4,
+  "source_sha256": {
+    "src/c06/__init__.py": "fbfa97b3f76b90ce0d185ea630e56e89af3a966bd619d8bb0a6c614d0f9159ae",
+    "src/c06/actions.py": "da1a96c6a4c9c0f0edd58560a0407838fc0e0ff0d6747f930624a31583ce1394",
+    "src/c06/agents.py": "9f4b2e19f8b4830bf90f00adf8cd3efaafab88ba6456ecfdb7b5ee4873486358",
+    "src/c06/analysis.py": "6d0c2ac94d0ac2ab72122eb300f160fc84c166a3c05eedfa0cc875d3efdf1ccf",
+    "src/c06/closedloop.py": "dd37417f102f201d5f1f1363e3f70c6d4cb194366e4b4a8d6561536a7e87f30c",
+    "src/c06/decision.py": "b5a68ff6898e1c539e778a96cf1a8040da4565f68d221b991a7c0b4336d54b33",
+    "src/c06/llm.py": "8ad1172f2b8b253db4c25629b422eb43e436901f3009a9e46658174bc754b35b",
+    "src/c06/mechanism.py": "8a30867df34a3e76752288584638769f043fd5b253396dc2771938c15432e477",
+    "src/c06/protocol.py": "23c630cd67876de75d6a2054cdc7631ae4455b74b9bc5c5015caf9c6ffe3cccb",
+    "src/c06/recovery.py": "6e9fcab4d23e3b5cc9226272af55c5054c87516613bd0c20369d9cc07def3dbb",
+    "src/c06/revised.py": "626304ba81aff170cd7c470022a864668768ae50b149f483d76962b36c6a11af",
+    "src/c06/robustness.py": "9ecda41760ed5c81025cc1abc616e49cd323d6e3a53ea654485e06b28ac50b29",
+    "src/c06/run.py": "d20ea2fab4d24d57412f0617011b6294fad64a3e7327db1648150e82eac176c9",
+    "src/c06/runner.py": "95e37f0a3707d4ea981540e3c71dfc8fe2988073f6941e29e5aa1b3c210e2a6b",
+    "src/c06/scenarios.py": "4abad26f4c139f71a83998ec7ea644c9f2ce3bc1a16a2d5ba18b73d965835c1c",
+    "src/c06/simulator.py": "ea5de314f57917b29f20c57979eaf24b671abec844d55b6c3e6f3697e6e8cc68",
+    "src/c06/types.py": "22233e6d24094053bff2961606de373a4a95235e7ece7d172bd554ebd96f2288",
+    "tools/merge_runs.py": "8d6a079fa8d7d87d9544858d31fb635cbc405e1c4b82dc2db74b64e83ada39c4",
+    "tools/run_closedloop.py": "8faf139f48e40b9d5be732294a09e7ff0d700dc88fea4b057574617464615fcc",
+    "tools/run_recovery.py": "a027be98569ea0c89247d5b12e03dc0d480b43474da0836389eb6703035d7536",
+    "tools/run_recovery_with_api.py": "7e1cd87f7363acc3568ed1cab0fa2384cbc0b05fb9bb31637be27843cd3de3b2",
+    "tools/run_with_api.py": "4210f65575f6abf6982c2dd88302165408f3b772e6de496d2a5e33a2cf98f84b"
+  },
+  "assets_sha256": {
+    "variants/recovery-21.json": "fc4f6abbadf2f70233f4663e58923c43af7510b52c53f17f1f9fc1b61420406a",
+    "variants/recovery-22.json": "2bec2872b11dbdabece146da3245009f8c4d10a9dc4bf1f49866c2e2bdf48138",
+    "variants/recovery-23.json": "a56accf34a4fec2580e4e9b1c975db31031f24f695eef32a333921e9a83d3eac",
+    "variants/recovery-24.json": "aad633bb7775a4d4c1e068c93274e8d468015cbfd94b960e40c1d88f8d1b86a8",
+    "variants/recovery-25.json": "3ff1987b2389570c257f6e0df5b34fc24eb53746f8890c1f14d73e8daf9d1791",
+    "preflight.json": "e989e0072707a6c3dc0e3a039e282cf4c339c0ae9a543f72e827869147524971",
+    "jobs/recovery-pump-RS-23.json": "bc2bb1e8cd51ce7da31269ab679f68c13411dff93753d44568e5cdf956c5b915",
+    "jobs/recovery-road-MS-23.json": "76c3d56e1f02adf7580748171882b76bc5a07d263cb9cd7775f0c923f14a77cb",
+    "jobs/recovery-demand-RS-25.json": "073bc7b548b38ca22ebd47c47f4e171e162a94b53c967451dbc106a23c6074e6",
+    "jobs/recovery-demand-MS-21.json": "3210aa78ca6b0bd95908933856a3c97fb85862f503ad0edd0eb6c545b162e050",
+    "jobs/recovery-demand-MS-25.json": "8f6c9f9b698d5fad077883a0c05ada338ebecbab06d7acc386517ea4ac86e378",
+    "jobs/recovery-demand-MS-22.json": "544e25590c43b80d4a2008805104c7770cc7a9b81b3da59f91e5d10c95b2adbd",
+    "jobs/recovery-none-MS-25.json": "d73f1c84689494431acf862875b06f9acffd0a316d8750bf3a58a84bdf10aa8e",
+    "jobs/recovery-pump-MS-25.json": "7fc3ea69972a8166fcd3949e1f7c68ca985acf169a2137e4c5ff338c3df5a62e",
+    "jobs/recovery-road-RF-21.json": "bddbc231836fbf2ca490fc026f3d2e117daff6094cbbf4da8e927473a6674187",
+    "jobs/recovery-road-RF-25.json": "3102fadd6ac890f2c26649626fdf696cde98abf4c762c86c8820950458cbcafb",
+    "jobs/recovery-none-RS-25.json": "898163f8452dd2d076e6e81f16f6747adcc2d2765841262b33aff584e5a36181",
+    "jobs/recovery-none-RS-21.json": "16a8f0ec82a7a4215c0b753f35a23576c9b4ce2afe492280888ad224ff7623c3",
+    "jobs/recovery-road-MF-23.json": "76541aacaecc58a0c7da6da88bc119181252fe0b39803dccb037f7bc3328bde4",
+    "jobs/recovery-none-RF-21.json": "d807247a7e13cc680053d3c60db4f9735ae0589daa5de42ab26be469373ad80c",
+    "jobs/recovery-demand-MF-23.json": "990de693622688ea40071918b9fd9ee1e2fe17232c507a735e6a0393b9ef7dfd",
+    "jobs/recovery-pump-RS-24.json": "ce29035a8886046e32ab78a8765fa653803526d42d4fe118ff4ff56f3d77a5a4",
+    "jobs/recovery-pump-RS-22.json": "5a8dd0d973db6dc564a62daf68ec160aac0d0a1148e791af75462b159464c441",
+    "jobs/recovery-none-MF-25.json": "8b34a4fb06bed06f5609e509c782ce0826e2a99fefaa9d4fbfbf88537360897b",
+    "jobs/recovery-pump-RS-21.json": "05dc3c270a49ddc333d1df846a2e32da484d3739ba02577c4cc9ccbe0e5a2e2a",
+    "jobs/recovery-demand-RF-25.json": "349a8122dea7530b1b2cdc47d49cb95e8b1a34eb5b2d91240d931b652d3edb49",
+    "jobs/recovery-demand-RS-23.json": "5273b2ffa0bb2dda4819f24c37fafdc95aab330053bf04f26a6c97af019d1077",
+    "jobs/recovery-none-RF-25.json": "f92971627632f287b4421d6d950342fc6cd66447647eb010e44b37d2192caaa9",
+    "jobs/recovery-road-RS-21.json": "d6e3f1c99edbc52858043a80537f0c3246c54f2aa48585370d2c532d2a0574a0",
+    "jobs/recovery-demand-RF-22.json": "25f9661b4c7b0a97ab7e447746e863065ab7e94bc885e08d920ed6a2b58b1e12",
+    "jobs/recovery-demand-RS-22.json": "0c5e71fb30d4ead1adc06b61f36d18ee53a5689df5e1d85a9f1d8d05ad27da25",
+    "jobs/recovery-pump-MS-24.json": "d876b09ff1e1d1dd3b7d9d5c2684dccfb1e248b1ee0702d8d13beb2b2ff20d0f",
+    "jobs/recovery-road-RF-22.json": "4e4dd34816ff9c6a20e1fbb711388f5c9d1ec3dc89c1f580c0355b0b32a8ed65",
+    "jobs/recovery-none-RF-23.json": "f617b7f8104511cfd174e448363299899870d2c0f511cb50b24b59e348e5a922",
+    "jobs/recovery-pump-RS-25.json": "b01f3f8484f4a5178e236bb5daa75a243a2266e848c66b36f686c87eefecdc7b",
+    "jobs/recovery-pump-MF-25.json": "94babb78236ccefbe2e21b1e7b8fd54d64276698998846f70dd4ba8e626e0fce",
+    "jobs/recovery-none-MS-23.json": "5ed707961c03b4a166f838ea926f31a2d67c2fa43eb3cf2e3dfcb9713af3ae22",
+    "jobs/recovery-none-RS-22.json": "22195d67869d1ee62d8ef8c9406d9666bcbecf17a50e9da5fa02415ddd136d06",
+    "jobs/recovery-road-MF-25.json": "e2790af00c1932895c7222137c36d80459ab15225e766da9bdf26824e700c3bd",
+    "jobs/recovery-road-RF-24.json": "c481cdd36842e3cd6b9aae75bce6d538aee8cde0ea95c9062e93c530bca1d6ae",
+    "jobs/recovery-none-MF-24.json": "e3804fcde349f2d2ecf9d89b793d41a36d66b7cd17090fd20736c3b1f0838f92",
+    "jobs/recovery-pump-RF-25.json": "32f68a62a69cf7cb1e9b34d1e1e3dfdb1c8aac7e23ce86b64f27414c3717a60c",
+    "jobs/recovery-none-MF-23.json": "0e79f874eb525636e8f4dbf16a7c47d75a16165917a204e7c63b865dd680b6b7",
+    "jobs/recovery-none-MS-22.json": "355793a2ee37fd9e10645478542d371430ae72dd25d800ec5ba93aa7d4164297",
+    "jobs/recovery-none-MF-21.json": "e1d5162d64e34507c243ac58a90a45eae3f32b57c8f7389aff64c3ae3959d9a1",
+    "jobs/recovery-road-RS-22.json": "347bb4ee85576547bd2475c64df461296d6147cc9171c7c6b6dc2cfdf8952d9f",
+    "jobs/recovery-pump-RF-21.json": "e17634f4d0a571fb14862ce56ab71cb79eba3b2dbbaef8ba91d5578b0b55fc1e",
+    "jobs/recovery-pump-MS-22.json": "d6cf17064e920b7b2eb747a10581330bc87493849ebabf85c06f5cc3d32c7789",
+    "jobs/recovery-demand-MS-24.json": "3abe2f84a64134d01200bd61be85ec20d695009e8a9db94bee558a1607edafd7",
+    "jobs/recovery-pump-MF-22.json": "2840938f7e284366997077c4099523e9fe34cbf5a16f4e36bb9de02491db24f1",
+    "jobs/recovery-demand-RF-24.json": "726b6ca63d2ad98dd39f8d41bd8ca7a5c6008c524df27f71b573da8d1ec18b06",
+    "jobs/recovery-road-RS-25.json": "67617f24517e76d4782ba4eb96fff66515cf424625a34d4c6aa0b06df3fed3c5",
+    "jobs/recovery-pump-MS-21.json": "d8550142a0905fd901211c6d1b7af5bd3443e303729eaf5e98e5a4e049d3bf9c",
+    "jobs/recovery-pump-RF-23.json": "a81817cb64f35e8d870c162510d8c66bda106b3c07acacf36117f75c89f5d1f1",
+    "jobs/recovery-none-RS-23.json": "39b89a99bd0a4c03a884ecd14cdf7370863249c59adfd100806133d4d37dcf18",
+    "jobs/recovery-demand-MS-23.json": "614e236b6d0077de7f8e1aee01cc6e74c61388f34dd8090be7afa5e9c8c7632b",
+    "jobs/recovery-demand-RF-21.json": "1db31a3a90776d59e24b33b06530ec31394dcde5b0eba481daf4e438751e495e",
+    "jobs/recovery-none-RF-24.json": "3134481e55b59e241a59e57208c8467f1e490349087246ff1befa18c02f57164",
+    "jobs/recovery-demand-RS-24.json": "e6501639c70fee2b2497c702744d36e5beb43ba136b0176c6bcdb4e656158e69",
+    "jobs/recovery-road-MS-22.json": "ecb39e67b63acd8552b52e363f2a8b2d2c89702c118109ea79053087b5635680",
+    "jobs/recovery-road-MS-21.json": "0d6a6a8a13e6d9c3b04cad644d223313da9a2ad124c7c71e519e3edf9b60bebd",
+    "jobs/recovery-demand-MF-24.json": "0e69ec5f8b701e491fa197407f6ec4dc67f448a3576ec98f8ccd5bbeb85d1cd8",
+    "jobs/recovery-pump-RF-22.json": "6756b7eb48365efcdd4bda4304ea25e91f0112ef96f35a0b4f3ef93443b2a2ea",
+    "jobs/recovery-none-MF-22.json": "137f52a04090a47fb152386b90e1211c4a273e7d315692425548f4ca1bc4b591",
+    "jobs/recovery-none-RF-22.json": "17a70f011f926e5ddccfda0a1a6e910ec893e815a1f8f274b45b8b2b551212d0",
+    "jobs/recovery-pump-RF-24.json": "609dfa551400f34ef6de291e7813a359315064e31307fe94dfbf528cc9994406",
+    "jobs/recovery-none-MS-21.json": "1aa8aaee1d923a9e4a58af1af21cdf03aaa0b7a2aeb1f09730e49f058833e17b",
+    "jobs/recovery-pump-MF-24.json": "0ad159a0b01c33832c25ebd2bec35068b1482290d9797ce5de6fc76780801e68",
+    "jobs/recovery-road-MS-25.json": "1f783871b9905f1e1750919047688dc8bedfe9f4d5bd3b1e5a06bea085a84abd",
+    "jobs/recovery-road-MF-21.json": "b8c8bc3707cc83beb897fe0e3be61b4b72c6d8aebd1d1ce6582a9268a4f6a2df",
+    "jobs/recovery-road-RF-23.json": "ee108e1c6d310e2cd5904ce44df562bc54c9065c28da19f17333f7f7918748c7",
+    "jobs/recovery-pump-MF-23.json": "39797b4167b8011c47c90d5dff287bde292dbfefd92030d89ee8ad4023629f79",
+    "jobs/recovery-pump-MS-23.json": "2311e4efc263bd006022a7c45e2a85fa820d7271935ed9469d59c74eff52d9b3",
+    "jobs/recovery-demand-MF-22.json": "06d9a92d3f68dc201da7f70d8abe2fd73deae679d001b1d6ce0a4193bc44474e",
+    "jobs/recovery-demand-MF-21.json": "d572ff17af7a3b8e32007a6ee7910e66f365b7e7258d79e2f88a86bdb56c2ec6",
+    "jobs/recovery-road-MF-22.json": "366baf94e1a5e9dbcdd55bf12572be009177e774ff4166520bffc56a8dfe541a",
+    "jobs/recovery-demand-RF-23.json": "eb9c6ea73e7e49421235b646a6ed34f5aebe627491c4e4eaf48d4c6390ba466e",
+    "jobs/recovery-pump-MF-21.json": "cb6d8c5a72e63cb3053fc0966a5cee8c9e83f20f32427fd9ff205e488a616503",
+    "jobs/recovery-road-RS-24.json": "62ec3f7c68483495dd9b9222ad9504bbc7f47786275c3db5ba670c592ed5aa66",
+    "jobs/recovery-none-RS-24.json": "0687a7a047f7f093f34ce4911d3c93dcd733aa3eb07d43562116db7ea3f2b472",
+    "jobs/recovery-demand-RS-21.json": "2736fa7810b36321ae8434870a9b440d0179b840acab250ad789b3442520d88d",
+    "jobs/recovery-road-MF-24.json": "5ec5d0c51a7c4c7d42f64bdb7722710dc844acc2b22b38c0e091e1323d5e36ec",
+    "jobs/recovery-demand-MF-25.json": "ac6ba48ebf36ccf62962fa9c6041215418d2de368a66f6bb527574a2a3dbd0b2",
+    "jobs/recovery-road-MS-24.json": "a77a8f915f9fced7256d58874a42fbd34ce940179376d7124ce1398000480b62",
+    "jobs/recovery-road-RS-23.json": "332ea71a7b667e54a8fa8b5d3a16c87d2cabfa155137ec9be8241f0f1759c9c2",
+    "jobs/recovery-none-MS-24.json": "43adb979e0c6e5145d02be86918734808d976720c71d02eb9234b2803b7aa9de"
+  },
+  "source_snapshot": "source_snapshot",
+  "sources": [
+    "runs/recovery_deepseek_n5/parts/recovery-pump-RS-23/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-MS-23/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-RS-25/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-MS-21/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-MS-25/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-MS-22/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-MS-25/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-MS-25/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-RF-21/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-RF-25/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-RS-25/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-RS-21/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-MF-23/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-RF-21/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-MF-23/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-RS-24/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-RS-22/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-MF-25/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-RS-21/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-RF-25/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-RS-23/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-RF-25/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-RS-21/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-RF-22/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-RS-22/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-MS-24/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-RF-22/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-RF-23/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-RS-25/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-MF-25/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-MS-23/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-RS-22/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-MF-25/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-RF-24/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-MF-24/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-RF-25/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-MF-23/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-MS-22/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-MF-21/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-RS-22/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-RF-21/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-MS-22/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-MS-24/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-MF-22/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-RF-24/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-RS-25/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-MS-21/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-RF-23/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-RS-23/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-MS-23/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-RF-21/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-RF-24/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-RS-24/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-MS-22/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-MS-21/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-MF-24/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-RF-22/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-MF-22/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-RF-22/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-RF-24/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-MS-21/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-MF-24/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-MS-25/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-MF-21/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-RF-23/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-MF-23/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-MS-23/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-MF-22/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-MF-21/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-MF-22/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-RF-23/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-pump-MF-21/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-RS-24/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-RS-24/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-RS-21/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-MF-24/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-demand-MF-25/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-MS-24/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-road-RS-23/attempt_1",
+    "runs/recovery_deepseek_n5/parts/recovery-none-MS-24/attempt_1"
+  ]
+}

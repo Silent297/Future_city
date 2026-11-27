@@ -1,0 +1,16 @@
+# secrets and local configuration
+.env
+api.txt
+*.key
+
+# raw logs are not part of the release
+*.log
+*.jsonl
+runs/**/tmp/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/

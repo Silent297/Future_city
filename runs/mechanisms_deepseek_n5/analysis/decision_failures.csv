@@ -1,0 +1,2 @@
+episode_id,condition,scenario,seed,round,agent,kind,reason,policy,attempts
+S2-I1M-10,I1M,S2,10,1,coordinator,decision_failure,"['交通:deploy_pump:D:None:3: insufficient pumps: need 3, have 1']",empty,2

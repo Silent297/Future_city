@@ -1,0 +1,5 @@
+condition,states,states_with_legal_opening,states_proposing_opening,selected_opening
+MF,35,12,11,10
+MS,35,9,8,10
+RF,35,35,0,0
+RS,35,35,0,0

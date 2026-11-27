@@ -1,0 +1,15 @@
+{
+  "complete_trajectories": 315,
+  "prefixes": 20,
+  "replay_ok": true,
+  "unique_charged_tokens": 7751799,
+  "unique_model_calls": 2680,
+  "unique_base_calls": 2680,
+  "unique_semantic_failures": 0,
+  "canonical_actions_checked": 3780,
+  "prefix_equality_verified": true,
+  "pressure_center_aliases": 20,
+  "mock": false,
+  "abandoned_attempts": [],
+  "all_received_tokens": 7751799
+}

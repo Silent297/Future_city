@@ -1,0 +1,5 @@
+scenario,single5_over_multi_tokens,approximate_token_match,note
+S1,1.0411116148336204,True,predefined tolerance 0.90..1.10
+S2,1.0429953709057134,True,predefined tolerance 0.90..1.10
+S3,1.0194734645714614,True,predefined tolerance 0.90..1.10
+fixed_families_pooled,1.0344070189101706,True,predefined tolerance 0.90..1.10

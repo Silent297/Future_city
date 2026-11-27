@@ -1,0 +1,28 @@
+{
+  "execution_sources_unchanged": 22,
+  "frozen_assets_verified": 390,
+  "analysis_and_figure_receipts_verified": true,
+  "recovery_source_receipt_verified": true,
+  "formal_pngs_manually_inspected": 13,
+  "pdf_pages": {
+    "01_design.pdf": 1,
+    "02_synthetic_network.pdf": 1,
+    "03_core_losses.pdf": 1,
+    "04_core_effects.pdf": 1,
+    "05_candidate_flow.pdf": 1,
+    "06_shock_response.pdf": 1,
+    "07_recovery.pdf": 1,
+    "08_fixed_road_case.pdf": 1,
+    "09_fixed_action_timeline.pdf": 1,
+    "10_pressure_loss.pdf": 1,
+    "11_pressure_differences.pdf": 1,
+    "12_cost_effect.pdf": 1,
+    "13_pressure_physical.pdf": 1
+  },
+  "credential_absence_checked_files": 1498,
+  "credential_found": false,
+  "run_lock_absent": true,
+  "python_process_count_after_completion": 0,
+  "tasklog_T0119": "done",
+  "workspace_ledger_preexisting_errors": 22
+}

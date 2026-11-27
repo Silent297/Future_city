@@ -1,0 +1,385 @@
+{
+  "rounds": 5,
+  "runoff": 0.8,
+  "nodes": [
+    {
+      "id": "A",
+      "name": "老城区A区",
+      "type": "district",
+      "pop": 327,
+      "critical": false,
+      "drainage": 0.45,
+      "shelter_capacity": 0
+    },
+    {
+      "id": "B",
+      "name": "新区B区",
+      "type": "district",
+      "pop": 328,
+      "critical": false,
+      "drainage": 0.12,
+      "shelter_capacity": 0
+    },
+    {
+      "id": "C",
+      "name": "工业园C区",
+      "type": "district",
+      "pop": 262,
+      "critical": false,
+      "drainage": 0.08,
+      "shelter_capacity": 0
+    },
+    {
+      "id": "D",
+      "name": "低洼D区",
+      "type": "district",
+      "pop": 390,
+      "critical": false,
+      "drainage": 0.06,
+      "shelter_capacity": 0
+    },
+    {
+      "id": "J1",
+      "name": "中心路口",
+      "type": "intersection",
+      "pop": 0,
+      "critical": false,
+      "drainage": 0.16,
+      "shelter_capacity": 0
+    },
+    {
+      "id": "J2",
+      "name": "北环路口",
+      "type": "intersection",
+      "pop": 0,
+      "critical": false,
+      "drainage": 0.08,
+      "shelter_capacity": 0
+    },
+    {
+      "id": "H",
+      "name": "市医院",
+      "type": "hospital",
+      "pop": 0,
+      "critical": true,
+      "drainage": 0.1,
+      "shelter_capacity": 0
+    },
+    {
+      "id": "SS1",
+      "name": "SS1变电站",
+      "type": "substation",
+      "pop": 0,
+      "critical": true,
+      "drainage": 0.12,
+      "shelter_capacity": 0
+    },
+    {
+      "id": "P1",
+      "name": "P1泵站",
+      "type": "pump",
+      "pop": 0,
+      "critical": true,
+      "drainage": 0.2,
+      "shelter_capacity": 0
+    },
+    {
+      "id": "S1",
+      "name": "S1避难所",
+      "type": "shelter",
+      "pop": 0,
+      "critical": true,
+      "drainage": 0.06,
+      "shelter_capacity": 500
+    },
+    {
+      "id": "S2",
+      "name": "S2避难所",
+      "type": "shelter",
+      "pop": 0,
+      "critical": true,
+      "drainage": 0.06,
+      "shelter_capacity": 500
+    },
+    {
+      "id": "M",
+      "name": "物资中心",
+      "type": "intersection",
+      "pop": 0,
+      "critical": false,
+      "drainage": 0.08,
+      "shelter_capacity": 0
+    }
+  ],
+  "edges": [
+    {
+      "id": "R1",
+      "from": "A",
+      "to": "B",
+      "length": 1.2,
+      "underpass": false
+    },
+    {
+      "id": "R2",
+      "from": "A",
+      "to": "H",
+      "length": 1.5,
+      "underpass": false
+    },
+    {
+      "id": "R3",
+      "from": "B",
+      "to": "J1",
+      "length": 1.0,
+      "underpass": false
+    },
+    {
+      "id": "R4",
+      "from": "C",
+      "to": "J1",
+      "length": 1.4,
+      "underpass": false
+    },
+    {
+      "id": "R5",
+      "from": "D",
+      "to": "J2",
+      "length": 1.3,
+      "underpass": false
+    },
+    {
+      "id": "U",
+      "from": "D",
+      "to": "H",
+      "length": 0.8,
+      "underpass": true
+    },
+    {
+      "id": "R6",
+      "from": "J1",
+      "to": "J2",
+      "length": 1.1,
+      "underpass": false
+    },
+    {
+      "id": "R7",
+      "from": "J2",
+      "to": "H",
+      "length": 1.0,
+      "underpass": false
+    },
+    {
+      "id": "R8",
+      "from": "H",
+      "to": "SS1",
+      "length": 0.9,
+      "underpass": false
+    },
+    {
+      "id": "R9",
+      "from": "SS1",
+      "to": "P1",
+      "length": 0.7,
+      "underpass": false
+    },
+    {
+      "id": "R10",
+      "from": "P1",
+      "to": "S2",
+      "length": 1.2,
+      "underpass": false
+    },
+    {
+      "id": "R11",
+      "from": "A",
+      "to": "S1",
+      "length": 1.6,
+      "underpass": false
+    },
+    {
+      "id": "R12",
+      "from": "B",
+      "to": "S2",
+      "length": 1.8,
+      "underpass": false
+    },
+    {
+      "id": "R13",
+      "from": "C",
+      "to": "SS1",
+      "length": 1.5,
+      "underpass": false
+    },
+    {
+      "id": "R14",
+      "from": "D",
+      "to": "S1",
+      "length": 2.0,
+      "underpass": false
+    },
+    {
+      "id": "R15",
+      "from": "D",
+      "to": "C",
+      "length": 1.4,
+      "underpass": false
+    },
+    {
+      "id": "R16",
+      "from": "B",
+      "to": "S1",
+      "length": 2.2,
+      "underpass": false
+    },
+    {
+      "id": "R17",
+      "from": "C",
+      "to": "P1",
+      "length": 1.7,
+      "underpass": false
+    },
+    {
+      "id": "R18",
+      "from": "J1",
+      "to": "H",
+      "length": 1.2,
+      "underpass": false
+    },
+    {
+      "id": "R19",
+      "from": "J2",
+      "to": "S1",
+      "length": 1.9,
+      "underpass": false
+    },
+    {
+      "id": "R20",
+      "from": "A",
+      "to": "J1",
+      "length": 1.3,
+      "underpass": false
+    },
+    {
+      "id": "R21",
+      "from": "M",
+      "to": "J1",
+      "length": 1.1,
+      "underpass": false
+    },
+    {
+      "id": "R22",
+      "from": "M",
+      "to": "P1",
+      "length": 1.6,
+      "underpass": false
+    }
+  ],
+  "resources": {
+    "pumps": 3,
+    "rescue_teams": 5,
+    "ambulances": 2,
+    "traffic_units": 3,
+    "repair_crews": 1,
+    "shelters": 2,
+    "supplies": 1000,
+    "support_requests": 2
+  },
+  "id": "S2",
+  "name": "极端短时强降雨 参数变体17",
+  "events": [
+    {
+      "round": 1,
+      "rain": 48.89,
+      "notes": "held-out synthetic parameter variant; original event types retained",
+      "trapped_new": {
+        "D": 25
+      }
+    },
+    {
+      "round": 2,
+      "rain": 78.56,
+      "notes": "held-out synthetic parameter variant; original event types retained",
+      "trapped_new": {
+        "D": 69
+      },
+      "close_edges": [
+        "U",
+        "R5",
+        "R14"
+      ]
+    },
+    {
+      "round": 3,
+      "rain": 48.42,
+      "notes": "held-out synthetic parameter variant; original event types retained",
+      "trapped_new": {
+        "D": 95
+      }
+    },
+    {
+      "round": 4,
+      "rain": 31.63,
+      "notes": "held-out synthetic parameter variant; original event types retained",
+      "trapped_new": {
+        "D": 44
+      },
+      "close_edges": [
+        "R22"
+      ]
+    },
+    {
+      "round": 5,
+      "rain": 8.93,
+      "notes": "held-out synthetic parameter variant; original event types retained",
+      "trapped_new": {}
+    }
+  ],
+  "designed_conflicts": [
+    {
+      "round": 1,
+      "type": "resource",
+      "agents": [
+        "应急",
+        "交通",
+        "能源"
+      ],
+      "description": "3 台泵车先给哪个热点"
+    },
+    {
+      "round": 2,
+      "type": "resource",
+      "agents": [
+        "应急",
+        "能源"
+      ],
+      "description": "泵车 U vs P1 排水"
+    },
+    {
+      "round": 2,
+      "type": "reachability",
+      "agents": [
+        "交通",
+        "应急"
+      ],
+      "description": "封 U vs 救援路线"
+    },
+    {
+      "round": 3,
+      "type": "resource",
+      "agents": [
+        "能源",
+        "应急"
+      ],
+      "description": "医院发电机 vs 泵站供电"
+    },
+    {
+      "round": 4,
+      "type": "reachability",
+      "agents": [
+        "应急",
+        "交通"
+      ],
+      "description": "保物资 vs 保救援"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "episodes": 60,
+  "expected_episodes": 60,
+  "replay_ok": true,
+  "semantic_decision_failures": {
+    "S": 18,
+    "M2": 1
+  },
+  "episodes_with_semantic_failures": [
+    "S1-S-1",
+    "S1-S-2",
+    "S1-S-3",
+    "S1-S-4",
+    "S1-S-5",
+    "S2-M2-1",
+    "S2-S-1",
+    "S3-S-1",
+    "S3-S-2",
+    "S3-S-3",
+    "S3-S-4"
+  ],
+  "canonical_selections_verified": 505,
+  "mock": false,
+  "tokens_in": 3377065,
+  "tokens_out": 19389
+}

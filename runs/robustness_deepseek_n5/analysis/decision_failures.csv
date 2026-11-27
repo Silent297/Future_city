@@ -1,0 +1,19 @@
+episode_id,condition,scenario,seed,round,agent,kind,reason,policy,attempts
+S1-SINGLE1-11,SINGLE1,S1,11,2,planner,decision_failure,"['应急:dispatch_rescue:D:team:2: no rescue demand at D', '应急:dispatch_rescue:C:team:4: insufficient rescue_teams: need 4, have 0', '应急:dispatch_rescue:C:team:2: insufficient rescue_teams: need 2, have 0']",empty,2
+S1-SINGLE1-11,SINGLE1,S1,11,3,planner,decision_failure,"['应急:dispatch_rescue:D:team:1: insufficient rescue_teams: need 1, have 0']",empty,2
+S1-SINGLE1-11,SINGLE1,S1,11,5,planner,decision_failure,"['应急:dispatch_rescue:B:ambulance:1: insufficient ambulances: need 1, have 0']",empty,2
+S3-NO_ROAD-12,NO_ROAD,S3,12,3,coordinator,decision_failure,"['能源:deploy_pump:J1:None:1: insufficient pumps: need 1, have 0']",empty,2
+S1-SINGLE1-12,SINGLE1,S1,12,3,planner,decision_failure,"['应急:dispatch_rescue:D:team:1: insufficient rescue_teams: need 1, have 0', '应急:evacuate:A:None:1: nobody trapped at A']",empty,2
+S1-SINGLE1-12,SINGLE1,S1,12,5,planner,decision_failure,"['应急:dispatch_rescue:D:ambulance:2: insufficient ambulances: need 2, have 0', '应急:dispatch_rescue:A:ambulance:2: insufficient ambulances: need 2, have 0', '应急:dispatch_rescue:B:ambulance:2: insufficient ambulances: need 2, have 0']",empty,2
+S3-SINGLE1-11,SINGLE1,S3,11,5,planner,decision_failure,"['应急:evacuate:D:None:1: insufficient rescue_teams: need 1, have 0']",empty,2
+S1-SINGLE1-15,SINGLE1,S1,15,2,planner,decision_failure,['应急:dispatch_rescue:D:team:2: no rescue demand at D'],empty,2
+S1-SINGLE1-15,SINGLE1,S1,15,4,planner,decision_failure,"['交通:deploy_pump:J2:None:2: insufficient pumps: need 2, have 0', '应急:dispatch_rescue:C:team:2: insufficient rescue_teams: need 2, have 0']",empty,2
+S1-SINGLE1-15,SINGLE1,S1,15,5,planner,decision_failure,"['应急:dispatch_rescue:C:team:2: insufficient rescue_teams: need 2, have 0', '应急:evacuate:C:None:2: insufficient rescue_teams: need 2, have 0']",empty,2
+S2-SINGLE1-15,SINGLE1,S2,15,2,planner,decision_failure,['应急:evacuate:A:None:1: nobody trapped at A'],empty,2
+S3-SINGLE1-15,SINGLE1,S3,15,1,planner,decision_failure,['应急:dispatch_rescue:D:team:2: no rescue demand at D'],empty,2
+S2-NO_ROAD-12,NO_ROAD,S2,12,3,coordinator,decision_failure,"['能源:deploy_pump:J1:None:1: insufficient pumps: need 1, have 0']",empty,2
+S3-SINGLE1-12,SINGLE1,S3,12,2,planner,decision_failure,"['应急:dispatch_rescue:D:team:1: insufficient rescue_teams: need 1, have 0']",empty,2
+S2-NO_TRAPPED-14,NO_TRAPPED,S2,14,4,coordinator,decision_failure,"['能源:deploy_pump:P1:None:1: insufficient pumps: need 1, have 0']",empty,2
+S3-NO_TRAPPED-15,NO_TRAPPED,S3,15,3,coordinator,decision_failure,"['交通:deploy_pump:J1:None:1: insufficient pumps: need 1, have 0']",empty,2
+S1-SINGLE1-13,SINGLE1,S1,13,5,planner,decision_failure,"['应急:dispatch_rescue:D:team:1: insufficient rescue_teams: need 1, have 0']",empty,2
+S1-MULTI-15,MULTI,S1,15,3,coordinator,decision_failure,"['能源:deploy_pump:A:None:1: insufficient pumps: need 1, have 0']",empty,2

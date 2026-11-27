@@ -1,0 +1,42 @@
+{
+  "episodes": 150,
+  "replay_ok": true,
+  "masks_and_role_views_checked": 1800,
+  "canonical_actions_verified": 2029,
+  "base_model_calls_verified": 2325,
+  "semantic_failures": 18,
+  "mock": false,
+  "source_and_variants_verified": true,
+  "model_calls": 2428,
+  "tokens_in": 10339169,
+  "tokens_out": 63066,
+  "total_tokens": 10402235,
+  "budget_matching": [
+    {
+      "scenario": "S1",
+      "single5_over_multi_tokens": 1.0411116148336204,
+      "approximate_token_match": true,
+      "note": "predefined tolerance 0.90..1.10"
+    },
+    {
+      "scenario": "S2",
+      "single5_over_multi_tokens": 1.0429953709057134,
+      "approximate_token_match": true,
+      "note": "predefined tolerance 0.90..1.10"
+    },
+    {
+      "scenario": "S3",
+      "single5_over_multi_tokens": 1.0194734645714614,
+      "approximate_token_match": true,
+      "note": "predefined tolerance 0.90..1.10"
+    },
+    {
+      "scenario": "fixed_families_pooled",
+      "single5_over_multi_tokens": 1.0344070189101706,
+      "approximate_token_match": true,
+      "note": "predefined tolerance 0.90..1.10"
+    }
+  ],
+  "abandoned_attempts": [],
+  "all_observed_tokens": 10402235
+}

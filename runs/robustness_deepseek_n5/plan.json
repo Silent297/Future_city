@@ -1,0 +1,978 @@
+{
+  "version": "robustness-v1",
+  "mock": false,
+  "model": "deepseek-v4.1-flash-1017",
+  "thinking": "disabled",
+  "temperature": 0,
+  "max_tokens": 3000,
+  "concurrency": 2,
+  "repeats": 5,
+  "seeds": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "jobs": [
+    {
+      "scenario": "S2",
+      "condition": "RSEARCH",
+      "seed": 14,
+      "scenario_file": "variants/test/S2-14.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_BACKUP",
+      "seed": 11,
+      "scenario_file": "variants/test/S1-11.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "RSEARCH",
+      "seed": 14,
+      "scenario_file": "variants/test/S3-14.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_TRAPPED",
+      "seed": 15,
+      "scenario_file": "variants/test/S1-15.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "SINGLE1",
+      "seed": 14,
+      "scenario_file": "variants/test/S2-14.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "MULTI",
+      "seed": 11,
+      "scenario_file": "variants/test/S1-11.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_ROAD",
+      "seed": 11,
+      "scenario_file": "variants/test/S3-11.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "MULTI",
+      "seed": 14,
+      "scenario_file": "variants/test/S2-14.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "SINGLE5",
+      "seed": 13,
+      "scenario_file": "variants/test/S1-13.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "RSEARCH",
+      "seed": 13,
+      "scenario_file": "variants/test/S2-13.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_TRAPPED",
+      "seed": 12,
+      "scenario_file": "variants/test/S2-12.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_TRAPPED",
+      "seed": 12,
+      "scenario_file": "variants/test/S3-12.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "MULTI",
+      "seed": 11,
+      "scenario_file": "variants/test/S2-11.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "RBASE",
+      "seed": 12,
+      "scenario_file": "variants/test/S3-12.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "SINGLE1",
+      "seed": 11,
+      "scenario_file": "variants/test/S1-11.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_TRAPPED",
+      "seed": 11,
+      "scenario_file": "variants/test/S1-11.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "SINGLE5",
+      "seed": 14,
+      "scenario_file": "variants/test/S1-14.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "MULTI",
+      "seed": 12,
+      "scenario_file": "variants/test/S3-12.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "RBASE",
+      "seed": 15,
+      "scenario_file": "variants/test/S3-15.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "RBASE",
+      "seed": 13,
+      "scenario_file": "variants/test/S3-13.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "SINGLE5",
+      "seed": 12,
+      "scenario_file": "variants/test/S1-12.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "RSAFE",
+      "seed": 11,
+      "scenario_file": "variants/test/S2-11.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_TRAPPED",
+      "seed": 14,
+      "scenario_file": "variants/test/S1-14.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "MULTI",
+      "seed": 15,
+      "scenario_file": "variants/test/S2-15.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "RSAFE",
+      "seed": 13,
+      "scenario_file": "variants/test/S1-13.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "RSAFE",
+      "seed": 13,
+      "scenario_file": "variants/test/S3-13.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_ROAD",
+      "seed": 12,
+      "scenario_file": "variants/test/S3-12.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "RSEARCH",
+      "seed": 12,
+      "scenario_file": "variants/test/S3-12.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "SINGLE1",
+      "seed": 12,
+      "scenario_file": "variants/test/S1-12.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_REPAIR",
+      "seed": 11,
+      "scenario_file": "variants/test/S3-11.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_REPAIR",
+      "seed": 11,
+      "scenario_file": "variants/test/S2-11.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "RSAFE",
+      "seed": 11,
+      "scenario_file": "variants/test/S3-11.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "SINGLE1",
+      "seed": 11,
+      "scenario_file": "variants/test/S3-11.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_BACKUP",
+      "seed": 13,
+      "scenario_file": "variants/test/S2-13.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "RSAFE",
+      "seed": 12,
+      "scenario_file": "variants/test/S1-12.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_TRAPPED",
+      "seed": 12,
+      "scenario_file": "variants/test/S1-12.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "RSAFE",
+      "seed": 15,
+      "scenario_file": "variants/test/S1-15.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_ROAD",
+      "seed": 14,
+      "scenario_file": "variants/test/S2-14.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_ROAD",
+      "seed": 14,
+      "scenario_file": "variants/test/S1-14.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_BACKUP",
+      "seed": 12,
+      "scenario_file": "variants/test/S1-12.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_ROAD",
+      "seed": 11,
+      "scenario_file": "variants/test/S1-11.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_ROAD",
+      "seed": 13,
+      "scenario_file": "variants/test/S2-13.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "MULTI",
+      "seed": 14,
+      "scenario_file": "variants/test/S1-14.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "RSAFE",
+      "seed": 15,
+      "scenario_file": "variants/test/S2-15.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_REPAIR",
+      "seed": 12,
+      "scenario_file": "variants/test/S3-12.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_BACKUP",
+      "seed": 15,
+      "scenario_file": "variants/test/S2-15.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "RSAFE",
+      "seed": 11,
+      "scenario_file": "variants/test/S1-11.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "RSEARCH",
+      "seed": 15,
+      "scenario_file": "variants/test/S2-15.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "SINGLE5",
+      "seed": 11,
+      "scenario_file": "variants/test/S1-11.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_BACKUP",
+      "seed": 15,
+      "scenario_file": "variants/test/S1-15.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_BACKUP",
+      "seed": 12,
+      "scenario_file": "variants/test/S3-12.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "SINGLE1",
+      "seed": 15,
+      "scenario_file": "variants/test/S1-15.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "SINGLE1",
+      "seed": 12,
+      "scenario_file": "variants/test/S2-12.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_REPAIR",
+      "seed": 15,
+      "scenario_file": "variants/test/S3-15.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "RSEARCH",
+      "seed": 15,
+      "scenario_file": "variants/test/S3-15.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "RSEARCH",
+      "seed": 11,
+      "scenario_file": "variants/test/S3-11.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "SINGLE1",
+      "seed": 15,
+      "scenario_file": "variants/test/S2-15.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "RSEARCH",
+      "seed": 15,
+      "scenario_file": "variants/test/S1-15.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_TRAPPED",
+      "seed": 13,
+      "scenario_file": "variants/test/S3-13.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "SINGLE1",
+      "seed": 15,
+      "scenario_file": "variants/test/S3-15.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "SINGLE5",
+      "seed": 11,
+      "scenario_file": "variants/test/S3-11.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "RBASE",
+      "seed": 11,
+      "scenario_file": "variants/test/S2-11.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "SINGLE1",
+      "seed": 11,
+      "scenario_file": "variants/test/S2-11.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_BACKUP",
+      "seed": 11,
+      "scenario_file": "variants/test/S2-11.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_BACKUP",
+      "seed": 12,
+      "scenario_file": "variants/test/S2-12.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "MULTI",
+      "seed": 12,
+      "scenario_file": "variants/test/S2-12.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_REPAIR",
+      "seed": 12,
+      "scenario_file": "variants/test/S2-12.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_BACKUP",
+      "seed": 13,
+      "scenario_file": "variants/test/S3-13.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_BACKUP",
+      "seed": 14,
+      "scenario_file": "variants/test/S1-14.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "RBASE",
+      "seed": 12,
+      "scenario_file": "variants/test/S2-12.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "SINGLE5",
+      "seed": 11,
+      "scenario_file": "variants/test/S2-11.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "RBASE",
+      "seed": 14,
+      "scenario_file": "variants/test/S2-14.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "RSAFE",
+      "seed": 12,
+      "scenario_file": "variants/test/S2-12.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_REPAIR",
+      "seed": 15,
+      "scenario_file": "variants/test/S2-15.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "SINGLE5",
+      "seed": 13,
+      "scenario_file": "variants/test/S3-13.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_ROAD",
+      "seed": 12,
+      "scenario_file": "variants/test/S2-12.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_BACKUP",
+      "seed": 14,
+      "scenario_file": "variants/test/S2-14.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "MULTI",
+      "seed": 11,
+      "scenario_file": "variants/test/S3-11.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "RSEARCH",
+      "seed": 11,
+      "scenario_file": "variants/test/S1-11.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "RSAFE",
+      "seed": 14,
+      "scenario_file": "variants/test/S1-14.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "SINGLE1",
+      "seed": 14,
+      "scenario_file": "variants/test/S1-14.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "SINGLE5",
+      "seed": 14,
+      "scenario_file": "variants/test/S3-14.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "MULTI",
+      "seed": 13,
+      "scenario_file": "variants/test/S1-13.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "SINGLE1",
+      "seed": 12,
+      "scenario_file": "variants/test/S3-12.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_REPAIR",
+      "seed": 13,
+      "scenario_file": "variants/test/S3-13.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_REPAIR",
+      "seed": 15,
+      "scenario_file": "variants/test/S1-15.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "MULTI",
+      "seed": 13,
+      "scenario_file": "variants/test/S2-13.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_REPAIR",
+      "seed": 14,
+      "scenario_file": "variants/test/S2-14.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_ROAD",
+      "seed": 14,
+      "scenario_file": "variants/test/S3-14.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_TRAPPED",
+      "seed": 14,
+      "scenario_file": "variants/test/S2-14.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "RBASE",
+      "seed": 14,
+      "scenario_file": "variants/test/S3-14.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "RBASE",
+      "seed": 12,
+      "scenario_file": "variants/test/S1-12.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_TRAPPED",
+      "seed": 14,
+      "scenario_file": "variants/test/S3-14.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "RSAFE",
+      "seed": 15,
+      "scenario_file": "variants/test/S3-15.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "RBASE",
+      "seed": 11,
+      "scenario_file": "variants/test/S3-11.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_ROAD",
+      "seed": 15,
+      "scenario_file": "variants/test/S1-15.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_REPAIR",
+      "seed": 14,
+      "scenario_file": "variants/test/S1-14.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "RBASE",
+      "seed": 15,
+      "scenario_file": "variants/test/S2-15.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "SINGLE5",
+      "seed": 12,
+      "scenario_file": "variants/test/S3-12.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "MULTI",
+      "seed": 12,
+      "scenario_file": "variants/test/S1-12.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "RBASE",
+      "seed": 13,
+      "scenario_file": "variants/test/S2-13.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_TRAPPED",
+      "seed": 15,
+      "scenario_file": "variants/test/S3-15.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "MULTI",
+      "seed": 14,
+      "scenario_file": "variants/test/S3-14.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_ROAD",
+      "seed": 13,
+      "scenario_file": "variants/test/S3-13.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "RSEARCH",
+      "seed": 13,
+      "scenario_file": "variants/test/S1-13.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "RSAFE",
+      "seed": 14,
+      "scenario_file": "variants/test/S3-14.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "SINGLE5",
+      "seed": 12,
+      "scenario_file": "variants/test/S2-12.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_REPAIR",
+      "seed": 14,
+      "scenario_file": "variants/test/S3-14.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_ROAD",
+      "seed": 15,
+      "scenario_file": "variants/test/S2-15.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "MULTI",
+      "seed": 15,
+      "scenario_file": "variants/test/S3-15.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "RSEARCH",
+      "seed": 12,
+      "scenario_file": "variants/test/S2-12.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_ROAD",
+      "seed": 12,
+      "scenario_file": "variants/test/S1-12.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_TRAPPED",
+      "seed": 11,
+      "scenario_file": "variants/test/S3-11.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_ROAD",
+      "seed": 13,
+      "scenario_file": "variants/test/S1-13.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_TRAPPED",
+      "seed": 11,
+      "scenario_file": "variants/test/S2-11.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "SINGLE1",
+      "seed": 13,
+      "scenario_file": "variants/test/S3-13.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_REPAIR",
+      "seed": 13,
+      "scenario_file": "variants/test/S2-13.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "SINGLE1",
+      "seed": 13,
+      "scenario_file": "variants/test/S1-13.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "RSEARCH",
+      "seed": 13,
+      "scenario_file": "variants/test/S3-13.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "RBASE",
+      "seed": 14,
+      "scenario_file": "variants/test/S1-14.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_BACKUP",
+      "seed": 11,
+      "scenario_file": "variants/test/S3-11.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_BACKUP",
+      "seed": 15,
+      "scenario_file": "variants/test/S3-15.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_BACKUP",
+      "seed": 14,
+      "scenario_file": "variants/test/S3-14.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "SINGLE5",
+      "seed": 14,
+      "scenario_file": "variants/test/S2-14.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_BACKUP",
+      "seed": 13,
+      "scenario_file": "variants/test/S1-13.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "RSEARCH",
+      "seed": 12,
+      "scenario_file": "variants/test/S1-12.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "SINGLE1",
+      "seed": 14,
+      "scenario_file": "variants/test/S3-14.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "RSEARCH",
+      "seed": 14,
+      "scenario_file": "variants/test/S1-14.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "NO_ROAD",
+      "seed": 15,
+      "scenario_file": "variants/test/S3-15.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_REPAIR",
+      "seed": 13,
+      "scenario_file": "variants/test/S1-13.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_TRAPPED",
+      "seed": 15,
+      "scenario_file": "variants/test/S2-15.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "MULTI",
+      "seed": 15,
+      "scenario_file": "variants/test/S1-15.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "RSAFE",
+      "seed": 12,
+      "scenario_file": "variants/test/S3-12.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "RSEARCH",
+      "seed": 11,
+      "scenario_file": "variants/test/S2-11.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "SINGLE5",
+      "seed": 15,
+      "scenario_file": "variants/test/S2-15.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_REPAIR",
+      "seed": 12,
+      "scenario_file": "variants/test/S1-12.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_TRAPPED",
+      "seed": 13,
+      "scenario_file": "variants/test/S2-13.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_TRAPPED",
+      "seed": 13,
+      "scenario_file": "variants/test/S1-13.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "SINGLE5",
+      "seed": 13,
+      "scenario_file": "variants/test/S2-13.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "SINGLE5",
+      "seed": 15,
+      "scenario_file": "variants/test/S3-15.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "RBASE",
+      "seed": 13,
+      "scenario_file": "variants/test/S1-13.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "SINGLE1",
+      "seed": 13,
+      "scenario_file": "variants/test/S2-13.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "NO_ROAD",
+      "seed": 11,
+      "scenario_file": "variants/test/S2-11.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "SINGLE5",
+      "seed": 15,
+      "scenario_file": "variants/test/S1-15.json"
+    },
+    {
+      "scenario": "S3",
+      "condition": "MULTI",
+      "seed": 13,
+      "scenario_file": "variants/test/S3-13.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "RBASE",
+      "seed": 11,
+      "scenario_file": "variants/test/S1-11.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "RBASE",
+      "seed": 15,
+      "scenario_file": "variants/test/S1-15.json"
+    },
+    {
+      "scenario": "S1",
+      "condition": "NO_REPAIR",
+      "seed": 11,
+      "scenario_file": "variants/test/S1-11.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "RSAFE",
+      "seed": 14,
+      "scenario_file": "variants/test/S2-14.json"
+    },
+    {
+      "scenario": "S2",
+      "condition": "RSAFE",
+      "seed": 13,
+      "scenario_file": "variants/test/S2-13.json"
+    }
+  ],
+  "assets_sha256": {
+    "variants/development/S1-0.json": "945963a4f5014e7b5194655234eab6c6e9911efc50ac35fc80e796c51f270c1c",
+    "variants/test/S1-11.json": "fa5254e1bc7b115f614c2a9a0b77a42852b03a45982771abb5613b0d3063a447",
+    "variants/test/S1-12.json": "51eb361657ebec9a90dce21f5fbf3ed5b66e68161a5cfcad33bc95d90898af81",
+    "variants/test/S1-13.json": "68e95da45ee32a94ebaa0c6be9e4fcbe48e07b2ba9b683f623c2c97607de2be9",
+    "variants/test/S1-14.json": "5562fe1db945daf218d322001fc442a7b21f66e95deadf98aaae46a6bf0613e3",
+    "variants/test/S1-15.json": "24e2617cfe468238bb9d69331a6173fbe5f8a8ec6c60975b3ba04f5a8e02d579",
+    "variants/development/S2-0.json": "be8b054f33228a26f4f413c65b828af14673979fac0e048a33587857bf27a5af",
+    "variants/test/S2-11.json": "57c9f0d46d5d06d28c27a9c0de2ace19e9656eca0f164f1a388a42b449cc628b",
+    "variants/test/S2-12.json": "641b83cf6ce017dc383e634607fda5f4ae7ca3c31e555822b43389399ad1b325",
+    "variants/test/S2-13.json": "d4f94ffcae1ac32cdef73410496f89b4f19231b17432a2935acada7d746404a9",
+    "variants/test/S2-14.json": "46aaad130929769516e2ee9a4e37a3a39ebb612cfe4a9f4443aec2ff9ffb86ff",
+    "variants/test/S2-15.json": "6cf88dbe74b5d2552f2c8cfb0eb6d61802cf4a35dbd4fa143ca4f8516080fac2",
+    "variants/development/S3-0.json": "d202076ac92c4a51065c3626ec7d4d4133944d6cfd6b25dd0d48463375e5c05a",
+    "variants/test/S3-11.json": "a8024a7329d0a9fa887a3f35af9df5de12f9f3268f9d3b2d62962e5f0c5827ba",
+    "variants/test/S3-12.json": "926e2922efb45a522d09eb1670cdbaf2f7423a47adcc39a87b5080cc89dfc7db",
+    "variants/test/S3-13.json": "566dbfce1008a82b7e25f09096aeb5f0cd8bbdd38a818d6db92f5cfa952de07e",
+    "variants/test/S3-14.json": "fc670f14f04425abcc11fd0e3455c1fbecab3ede98673b1440e868d05a87cf11",
+    "variants/test/S3-15.json": "1fe0bdc332e052f3a2866d1a0e21ecfb77fbf8def48cf79e7f7dadc6328eb2a9"
+  },
+  "search": {
+    "beam_width": 3,
+    "depth": 4,
+    "shortlist": 24,
+    "forecast_horizon": 2
+  },
+  "matching": {
+    "MULTI_base_calls": 25,
+    "SINGLE5_base_calls": 25,
+    "SINGLE1_base_calls": 5,
+    "token_ratio_acceptance": [
+      0.9,
+      1.1
+    ],
+    "no_adaptive_budget_retuning": true
+  },
+  "source_sha256": {
+    "scenarios/s1.json": "8674d409560eb0b285b68f0c92dfc1da461404a31b0c16fbae9e3481a8e027aa",
+    "scenarios/s2.json": "2c22386d23a190a942e9a79712ca2367334cec8e2501361b3f3c8ddb4a34ee28",
+    "scenarios/s3.json": "94e0e85386835d474816bf5c57c139c2d3be25124f70db6ec9e682ea68df08d5",
+    "src/c06/__init__.py": "fbfa97b3f76b90ce0d185ea630e56e89af3a966bd619d8bb0a6c614d0f9159ae",
+    "src/c06/actions.py": "da1a96c6a4c9c0f0edd58560a0407838fc0e0ff0d6747f930624a31583ce1394",
+    "src/c06/agents.py": "9f4b2e19f8b4830bf90f00adf8cd3efaafab88ba6456ecfdb7b5ee4873486358",
+    "src/c06/analysis.py": "6d0c2ac94d0ac2ab72122eb300f160fc84c166a3c05eedfa0cc875d3efdf1ccf",
+    "src/c06/decision.py": "b5a68ff6898e1c539e778a96cf1a8040da4565f68d221b991a7c0b4336d54b33",
+    "src/c06/llm.py": "8ad1172f2b8b253db4c25629b422eb43e436901f3009a9e46658174bc754b35b",
+    "src/c06/mechanism.py": "8a30867df34a3e76752288584638769f043fd5b253396dc2771938c15432e477",
+    "src/c06/protocol.py": "23c630cd67876de75d6a2054cdc7631ae4455b74b9bc5c5015caf9c6ffe3cccb",
+    "src/c06/revised.py": "626304ba81aff170cd7c470022a864668768ae50b149f483d76962b36c6a11af",
+    "src/c06/robustness.py": "9ecda41760ed5c81025cc1abc616e49cd323d6e3a53ea654485e06b28ac50b29",
+    "src/c06/run.py": "d20ea2fab4d24d57412f0617011b6294fad64a3e7327db1648150e82eac176c9",
+    "src/c06/runner.py": "95e37f0a3707d4ea981540e3c71dfc8fe2988073f6941e29e5aa1b3c210e2a6b",
+    "src/c06/scenarios.py": "4abad26f4c139f71a83998ec7ea644c9f2ce3bc1a16a2d5ba18b73d965835c1c",
+    "src/c06/simulator.py": "ea5de314f57917b29f20c57979eaf24b671abec844d55b6c3e6f3697e6e8cc68",
+    "src/c06/types.py": "22233e6d24094053bff2961606de373a4a95235e7ece7d172bd554ebd96f2288",
+    "tools/merge_runs.py": "8d6a079fa8d7d87d9544858d31fb635cbc405e1c4b82dc2db74b64e83ada39c4",
+    "tools/run_robustness.py": "2b4659b55db1b30fdb77103f15f9009c475ce3ef6f007e97dd97d104bea3c318",
+    "tools/run_with_api.py": "67be23d4e43b31b45c296eae2472300947b74926c59aa9e5629d010c0927d454"
+  }
+}

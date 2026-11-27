@@ -1,0 +1,53 @@
+{
+  "project": "C06 智能体与未来城市决策：合肥暴雨内涝的受控实验",
+  "model": "deepseek-v4.1-flash-1017 (thinking disabled, temperature 0)",
+  "formal_trajectories_total": 695,
+  "batches": [
+    {
+      "id": "formal_deepseek_fresh_n5",
+      "paper_section": "5.2-5.3",
+      "episodes": 60,
+      "design": "R/S/M2/M3 x S1-S3 x seeds 1-5"
+    },
+    {
+      "id": "mechanisms_deepseek_n5",
+      "paper_section": "5.6",
+      "episodes": 90,
+      "design": "I0F/I0M/I1F/I1M/RR/RM x S1-S3 x seeds 6-10"
+    },
+    {
+      "id": "robustness_deepseek_n5",
+      "paper_section": "5.7",
+      "episodes": 150,
+      "design": "RBASE/RSAFE/RSEARCH/MULTI/SINGLE1/SINGLE5 + 4 field ablations x S1-S3 x seeds 11-15"
+    },
+    {
+      "id": "closedloop_deepseek_n5",
+      "paper_section": "5.8",
+      "episodes": 315,
+      "design": "RF/RS/MF/MS/FULL x S1-S3 x seeds 16-20; includes 80 shock and 160 pressure trajectories"
+    },
+    {
+      "id": "recovery_deepseek_n5",
+      "paper_section": "5.9",
+      "episodes": 80,
+      "design": "RF/RS/MF/MS x NONE/ROAD/PUMP/DEMAND incident x seeds 21-25, 8 rounds"
+    }
+  ],
+  "supplementary": [
+    {
+      "id": "search_diagnostic_v2",
+      "paper_section": "5.9",
+      "description": "300 same-state search diagnostics; not counted in 695"
+    },
+    {
+      "id": "road_candidate_repair_v1",
+      "paper_section": "5.9",
+      "description": "20 post-hoc rule candidate repair simulations; not counted in 695"
+    }
+  ],
+  "notes": [
+    "Each batch keeps manifest.json, metrics.csv, plan.json and numeric analysis tables.",
+    "Raw LLM/process logs (.jsonl/.log), figures and paper/report Markdown files are intentionally excluded."
+  ]
+}

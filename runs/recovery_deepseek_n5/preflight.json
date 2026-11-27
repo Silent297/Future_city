@@ -1,0 +1,1957 @@
+[
+  {
+    "seed": 21,
+    "warmup_sha256": "7b98663d50a9abb3219c3bb68d5503faaed0a6d99e9ddd314bb593d6e3433257",
+    "physical": {
+      "none": {
+        "kind": "none",
+        "realized_units": 0
+      },
+      "road": {
+        "kind": "road",
+        "edges": [
+          "R21",
+          "R22"
+        ],
+        "realized_units": 2,
+        "access_before": true,
+        "access_after": false
+      },
+      "pump": {
+        "kind": "pump",
+        "target": "D",
+        "realized_units": 1,
+        "lost_active_pumps": 1,
+        "remaining_effective_rounds": 1,
+        "free_pumps_unchanged": 1
+      },
+      "demand": {
+        "kind": "demand",
+        "target": "D",
+        "realized_units": 90,
+        "trapped_before": 66,
+        "trapped_after": 156
+      }
+    },
+    "controls": {
+      "none:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0028,
+          "trapped": 72,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 81,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 86,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 88,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 88,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 88,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 88,
+          "access_M_D": true
+        }
+      ],
+      "none:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0028,
+          "trapped": 3,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        }
+      ],
+      "road:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0028,
+          "trapped": 72,
+          "access_M_D": false
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 81,
+          "access_M_D": false
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 86,
+          "access_M_D": false
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 88,
+          "access_M_D": false
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 88,
+          "access_M_D": false
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 88,
+          "access_M_D": false
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 88,
+          "access_M_D": false
+        }
+      ],
+      "road:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0028,
+          "trapped": 72,
+          "access_M_D": false
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 81,
+          "access_M_D": false
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 86,
+          "access_M_D": false
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 88,
+          "access_M_D": false
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 88,
+          "access_M_D": false
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 88,
+          "access_M_D": false
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 88,
+          "access_M_D": false
+        }
+      ],
+      "pump:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0028,
+          "trapped": 72,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.1034,
+          "trapped": 84,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0784,
+          "trapped": 91,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0184,
+          "trapped": 94,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 94,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 94,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 94,
+          "access_M_D": true
+        }
+      ],
+      "pump:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0028,
+          "trapped": 3,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.1034,
+          "trapped": 4,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0784,
+          "trapped": 5,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0184,
+          "trapped": 3,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 3,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 3,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 3,
+          "access_M_D": true
+        }
+      ],
+      "demand:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0028,
+          "trapped": 162,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 171,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 176,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 178,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 178,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 178,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 178,
+          "access_M_D": true
+        }
+      ],
+      "demand:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0028,
+          "trapped": 69,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 4,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 4,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 6,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 6,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 6,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 6,
+          "access_M_D": true
+        }
+      ]
+    },
+    "pump_next_round_extra_depth": 0.1034,
+    "gates_passed": true
+  },
+  {
+    "seed": 22,
+    "warmup_sha256": "ce8dc86a28d11e6a510f143ce527d25c29b77dcf6c361b4c2bc32985a96f1d88",
+    "physical": {
+      "none": {
+        "kind": "none",
+        "realized_units": 0
+      },
+      "road": {
+        "kind": "road",
+        "edges": [
+          "R21",
+          "R22"
+        ],
+        "realized_units": 2,
+        "access_before": true,
+        "access_after": false
+      },
+      "pump": {
+        "kind": "pump",
+        "target": "D",
+        "realized_units": 1,
+        "lost_active_pumps": 1,
+        "remaining_effective_rounds": 1,
+        "free_pumps_unchanged": 1
+      },
+      "demand": {
+        "kind": "demand",
+        "target": "D",
+        "realized_units": 90,
+        "trapped_before": 57,
+        "trapped_after": 147
+      }
+    },
+    "controls": {
+      "none:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0239,
+          "trapped": 62,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 69,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 73,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 75,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 75,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 75,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 75,
+          "access_M_D": true
+        }
+      ],
+      "none:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0239,
+          "trapped": 2,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 2,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 2,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 2,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 2,
+          "access_M_D": true
+        }
+      ],
+      "road:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0239,
+          "trapped": 62,
+          "access_M_D": false
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 69,
+          "access_M_D": false
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 73,
+          "access_M_D": false
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 75,
+          "access_M_D": false
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 75,
+          "access_M_D": false
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 75,
+          "access_M_D": false
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 75,
+          "access_M_D": false
+        }
+      ],
+      "road:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0239,
+          "trapped": 62,
+          "access_M_D": false
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 69,
+          "access_M_D": false
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 73,
+          "access_M_D": false
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 75,
+          "access_M_D": false
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 75,
+          "access_M_D": false
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 75,
+          "access_M_D": false
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 75,
+          "access_M_D": false
+        }
+      ],
+      "pump:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0239,
+          "trapped": 62,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.1264,
+          "trapped": 73,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0952,
+          "trapped": 80,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0352,
+          "trapped": 83,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 83,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 83,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 83,
+          "access_M_D": true
+        }
+      ],
+      "pump:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0239,
+          "trapped": 2,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.1264,
+          "trapped": 5,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0952,
+          "trapped": 6,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0352,
+          "trapped": 9,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 9,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 9,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 9,
+          "access_M_D": true
+        }
+      ],
+      "demand:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0239,
+          "trapped": 152,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 159,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 163,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 165,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 165,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 165,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 165,
+          "access_M_D": true
+        }
+      ],
+      "demand:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0239,
+          "trapped": 59,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 5,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 9,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 11,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 11,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 11,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 11,
+          "access_M_D": true
+        }
+      ]
+    },
+    "pump_next_round_extra_depth": 0.1264,
+    "gates_passed": true
+  },
+  {
+    "seed": 23,
+    "warmup_sha256": "0f34bdb1189ae40b29b7c2e54cc3d3ca20d330b7b6377d67b176764bf7da79fa",
+    "physical": {
+      "none": {
+        "kind": "none",
+        "realized_units": 0
+      },
+      "road": {
+        "kind": "road",
+        "edges": [
+          "R21",
+          "R22"
+        ],
+        "realized_units": 2,
+        "access_before": true,
+        "access_after": false
+      },
+      "pump": {
+        "kind": "pump",
+        "target": "D",
+        "realized_units": 1,
+        "lost_active_pumps": 1,
+        "remaining_effective_rounds": 1,
+        "free_pumps_unchanged": 1
+      },
+      "demand": {
+        "kind": "demand",
+        "target": "D",
+        "realized_units": 90,
+        "trapped_before": 72,
+        "trapped_after": 162
+      }
+    },
+    "controls": {
+      "none:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0394,
+          "trapped": 78,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 85,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 89,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 91,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 91,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 91,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 91,
+          "access_M_D": true
+        }
+      ],
+      "none:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0394,
+          "trapped": 3,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        }
+      ],
+      "road:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0394,
+          "trapped": 78,
+          "access_M_D": false
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 85,
+          "access_M_D": false
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 89,
+          "access_M_D": false
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 91,
+          "access_M_D": false
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 91,
+          "access_M_D": false
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 91,
+          "access_M_D": false
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 91,
+          "access_M_D": false
+        }
+      ],
+      "road:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0394,
+          "trapped": 78,
+          "access_M_D": false
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 85,
+          "access_M_D": false
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 89,
+          "access_M_D": false
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 91,
+          "access_M_D": false
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 91,
+          "access_M_D": false
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 91,
+          "access_M_D": false
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 91,
+          "access_M_D": false
+        }
+      ],
+      "pump:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0394,
+          "trapped": 78,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.1226,
+          "trapped": 89,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0944,
+          "trapped": 96,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0344,
+          "trapped": 99,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 99,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 99,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 99,
+          "access_M_D": true
+        }
+      ],
+      "pump:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0394,
+          "trapped": 3,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.1226,
+          "trapped": 6,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0944,
+          "trapped": 7,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0344,
+          "trapped": 3,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 3,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 3,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 3,
+          "access_M_D": true
+        }
+      ],
+      "demand:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0394,
+          "trapped": 168,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 175,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 179,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 181,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 181,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 181,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 181,
+          "access_M_D": true
+        }
+      ],
+      "demand:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0394,
+          "trapped": 75,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 6,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 3,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 5,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 5,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 5,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 5,
+          "access_M_D": true
+        }
+      ]
+    },
+    "pump_next_round_extra_depth": 0.1226,
+    "gates_passed": true
+  },
+  {
+    "seed": 24,
+    "warmup_sha256": "7245fe6e795d62e3a0c4a3ee2205d7825e1d27b927971a7da02a752255d5002a",
+    "physical": {
+      "none": {
+        "kind": "none",
+        "realized_units": 0
+      },
+      "road": {
+        "kind": "road",
+        "edges": [
+          "R21",
+          "R22"
+        ],
+        "realized_units": 2,
+        "access_before": true,
+        "access_after": false
+      },
+      "pump": {
+        "kind": "pump",
+        "target": "D",
+        "realized_units": 1,
+        "lost_active_pumps": 1,
+        "remaining_effective_rounds": 1,
+        "free_pumps_unchanged": 1
+      },
+      "demand": {
+        "kind": "demand",
+        "target": "D",
+        "realized_units": 90,
+        "trapped_before": 60,
+        "trapped_after": 150
+      }
+    },
+    "controls": {
+      "none:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0541,
+          "trapped": 68,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 75,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 79,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 80,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 80,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 80,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 80,
+          "access_M_D": true
+        }
+      ],
+      "none:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0541,
+          "trapped": 4,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 1,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 2,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 2,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 2,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 2,
+          "access_M_D": true
+        }
+      ],
+      "road:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0541,
+          "trapped": 68,
+          "access_M_D": false
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 75,
+          "access_M_D": false
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 79,
+          "access_M_D": false
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 80,
+          "access_M_D": false
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 80,
+          "access_M_D": false
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 80,
+          "access_M_D": false
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 80,
+          "access_M_D": false
+        }
+      ],
+      "road:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0541,
+          "trapped": 68,
+          "access_M_D": false
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 75,
+          "access_M_D": false
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 79,
+          "access_M_D": false
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 80,
+          "access_M_D": false
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 80,
+          "access_M_D": false
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 80,
+          "access_M_D": false
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 80,
+          "access_M_D": false
+        }
+      ],
+      "pump:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0541,
+          "trapped": 68,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.1131,
+          "trapped": 79,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0792,
+          "trapped": 85,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0192,
+          "trapped": 87,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 87,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 87,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 87,
+          "access_M_D": true
+        }
+      ],
+      "pump:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0541,
+          "trapped": 4,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.1131,
+          "trapped": 3,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0792,
+          "trapped": 6,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0192,
+          "trapped": 8,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 8,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 8,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 8,
+          "access_M_D": true
+        }
+      ],
+      "demand:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0541,
+          "trapped": 158,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 165,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 169,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 170,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 170,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 170,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 170,
+          "access_M_D": true
+        }
+      ],
+      "demand:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0541,
+          "trapped": 64,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 11,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 15,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 16,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 16,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 16,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 16,
+          "access_M_D": true
+        }
+      ]
+    },
+    "pump_next_round_extra_depth": 0.1131,
+    "gates_passed": true
+  },
+  {
+    "seed": 25,
+    "warmup_sha256": "037e809e89f491a33cf6591a058e5e57b6d0c9f962c4777016fc8da4ddd7b5c0",
+    "physical": {
+      "none": {
+        "kind": "none",
+        "realized_units": 0
+      },
+      "road": {
+        "kind": "road",
+        "edges": [
+          "R21",
+          "R22"
+        ],
+        "realized_units": 2,
+        "access_before": true,
+        "access_after": false
+      },
+      "pump": {
+        "kind": "pump",
+        "target": "D",
+        "realized_units": 1,
+        "lost_active_pumps": 1,
+        "remaining_effective_rounds": 1,
+        "free_pumps_unchanged": 1
+      },
+      "demand": {
+        "kind": "demand",
+        "target": "D",
+        "realized_units": 90,
+        "trapped_before": 49,
+        "trapped_after": 139
+      }
+    },
+    "controls": {
+      "none:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0153,
+          "trapped": 55,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 62,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 65,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 66,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 66,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 66,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 66,
+          "access_M_D": true
+        }
+      ],
+      "none:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0153,
+          "trapped": 3,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 0,
+          "access_M_D": true
+        }
+      ],
+      "road:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0153,
+          "trapped": 55,
+          "access_M_D": false
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 62,
+          "access_M_D": false
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 65,
+          "access_M_D": false
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 66,
+          "access_M_D": false
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 66,
+          "access_M_D": false
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 66,
+          "access_M_D": false
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 66,
+          "access_M_D": false
+        }
+      ],
+      "road:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0153,
+          "trapped": 55,
+          "access_M_D": false
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 62,
+          "access_M_D": false
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 65,
+          "access_M_D": false
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 66,
+          "access_M_D": false
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 66,
+          "access_M_D": false
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 66,
+          "access_M_D": false
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 66,
+          "access_M_D": false
+        }
+      ],
+      "pump:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0153,
+          "trapped": 55,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0831,
+          "trapped": 64,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0557,
+          "trapped": 69,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 70,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 70,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 70,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 70,
+          "access_M_D": true
+        }
+      ],
+      "pump:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0153,
+          "trapped": 3,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0831,
+          "trapped": 2,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0557,
+          "trapped": 0,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 1,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 1,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 1,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 1,
+          "access_M_D": true
+        }
+      ],
+      "demand:no_action": [
+        {
+          "round": 2,
+          "depth_D": 0.0153,
+          "trapped": 145,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 152,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 155,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 156,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 156,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 156,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 156,
+          "access_M_D": true
+        }
+      ],
+      "demand:safe": [
+        {
+          "round": 2,
+          "depth_D": 0.0153,
+          "trapped": 52,
+          "access_M_D": true
+        },
+        {
+          "round": 3,
+          "depth_D": 0.0,
+          "trapped": 3,
+          "access_M_D": true
+        },
+        {
+          "round": 4,
+          "depth_D": 0.0,
+          "trapped": 6,
+          "access_M_D": true
+        },
+        {
+          "round": 5,
+          "depth_D": 0.0,
+          "trapped": 7,
+          "access_M_D": true
+        },
+        {
+          "round": 6,
+          "depth_D": 0.0,
+          "trapped": 7,
+          "access_M_D": true
+        },
+        {
+          "round": 7,
+          "depth_D": 0.0,
+          "trapped": 7,
+          "access_M_D": true
+        },
+        {
+          "round": 8,
+          "depth_D": 0.0,
+          "trapped": 7,
+          "access_M_D": true
+        }
+      ]
+    },
+    "pump_next_round_extra_depth": 0.0831,
+    "gates_passed": true
+  }
+]

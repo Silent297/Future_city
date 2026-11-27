@@ -1,0 +1,12 @@
+{
+  "execution_sources_verified": 22,
+  "assets_verified": 86,
+  "old_closedloop_sources_unchanged": true,
+  "analysis_and_figure_receipts_verified": true,
+  "new_figure_sets": 9,
+  "single_page_pdfs": 9,
+  "all_nine_pngs_visually_inspected": true,
+  "credential_absence_checked_files": 657,
+  "credential_found": false,
+  "run_lock_absent": true
+}

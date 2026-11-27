@@ -1,0 +1,44 @@
+{
+  "episodes": 60,
+  "model_calls": 1026,
+  "logical_model_decisions": {
+    "M2": 361,
+    "M3": 556,
+    "S": 75
+  },
+  "corrections": 34,
+  "semantic_failures": 19,
+  "failures_by_actor": [
+    {
+      "condition": "M2",
+      "agent": "coordinator",
+      "count": 1
+    },
+    {
+      "condition": "S",
+      "agent": "S",
+      "count": 18
+    }
+  ],
+  "revised_role_decisions": {
+    "M3": 188
+  },
+  "executed_actions": {
+    "M2": 246,
+    "R": 240,
+    "M3": 259,
+    "S": 225
+  },
+  "rejected_actions": {
+    "M2": 0,
+    "R": 0,
+    "M3": 0,
+    "S": 0
+  },
+  "abandoned_transport_attempts": 0,
+  "abandoned_received_tokens_in": 0,
+  "abandoned_received_tokens_out": 0,
+  "successful_grid_tokens": 3396454,
+  "all_observed_formal_tokens": 3396454,
+  "note": "Usage covers responses received by the client. Unreturned requests may be billed separately by the gateway."
+}
