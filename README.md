@@ -22,6 +22,10 @@ python tools/check_paper_numbers.py
 
 该脚本读取各批次的 `metrics.csv` 与 `analysis/` 表，检查论文引用的关键数值（如 M2−S、共享态势/模型提案/模型定稿、强搜索参照、预算匹配、闭环交互、恢复计数与候选修复），并依据 `manifest.json` 中的 `source_sha256` 校验每批实际使用的代码快照。
 
+## 原始日志
+
+脱敏压缩日志发布在 [logs-v1 Release](https://github.com/Silent297/Future_city/releases/tag/logs-v1)。其中包含五批正式实验日志、closedloop 前缀日志、候选修复日志，以及 `log_manifest.json` 和 `SHA256SUMS.txt`。日志中的本地路径已替换为 `<C06_ROOT>`，未包含 API 密钥。
+
 ## 目录
 
 ```
